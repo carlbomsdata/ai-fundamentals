@@ -1,13 +1,13 @@
-# AI Fundamentals
+# Claude Fundamentals
 
 Illustrated guides to the building blocks of Claude. Each guide describes one building block: what it is, how it is built, how it works step by step and how you use it in Claude Code, in the Claude apps and in the API.
 
-**Read the guides: <https://carlbomsdata.github.io/ai-fundamentals/>**
+**Read the guides: <https://carlbomsdata.github.io/claude-fundamentals/>**
 
 | Guide | Describes |
 |---|---|
-| [MCP](https://carlbomsdata.github.io/ai-fundamentals/mcp.html) | The Model Context Protocol gives Claude access to systems outside Claude: files, databases and services. |
-| [Skills](https://carlbomsdata.github.io/ai-fundamentals/skills.html) | A skill teaches Claude how a certain kind of work is done: instructions, scripts and templates in a folder. |
+| [MCP](https://carlbomsdata.github.io/claude-fundamentals/mcp.html) | The Model Context Protocol gives Claude access to systems outside Claude: files, databases and services. |
+| [Skills](https://carlbomsdata.github.io/claude-fundamentals/skills.html) | A skill teaches Claude how a certain kind of work is done: instructions, scripts and templates in a folder. |
 
 ![A skill gives Claude instructions; an MCP server gives Claude tools and data](img/compare.svg)
 
