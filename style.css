@@ -1,0 +1,60 @@
+/* Same theme as the technical documentation: Arial, one accent colour (orange E8710A), dark headings, orange table heads */
+:root { --orange: #E8710A; --dark: #1E1E1E; --grey: #4A4A4A; --line: #D9D9D9; --soft: #F4F4F4; --tint: #FDEBDA; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.6; color: var(--dark); background: #fff; counter-reset: fig tab; }
+a { color: var(--orange); }
+nav.top { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 5; }
+nav.top div { max-width: 900px; margin: 0 auto; padding: 12px 20px; display: flex; gap: 24px; flex-wrap: wrap; align-items: baseline; }
+nav.top a { color: var(--dark); text-decoration: none; font-weight: bold; }
+nav.top a.here, nav.top a:hover { color: var(--orange); }
+nav.top a.home { margin-right: auto; }
+main { max-width: 900px; margin: 0 auto; padding: 0 20px 80px; }
+
+.cover { padding: 56px 0 8px; }
+.cover h1 { font-size: 56px; line-height: 1.1; margin: 0; border: 0; padding: 0; }
+.cover p.sub { font-size: 28px; font-weight: bold; color: var(--orange); margin: 6px 0 32px; }
+.cover img { width: 100%; height: auto; display: block; border-radius: 6px; }
+
+h1 { font-size: 32px; margin: 72px 0 20px; padding-bottom: 8px; border-bottom: 3px solid var(--orange); scroll-margin-top: 64px; }
+h2 { font-size: 22px; margin: 44px 0 12px; scroll-margin-top: 64px; }
+p { margin: 0 0 14px; }
+p.lead { font-size: 18px; color: var(--grey); margin-bottom: 20px; }
+ul, ol { margin: 0 0 16px; padding-left: 26px; }
+li { margin-bottom: 6px; }
+
+figure { margin: 28px 0 32px; text-align: center; counter-increment: fig; }
+figure img { max-width: 100%; height: auto; }
+figcaption { font-size: 14px; color: var(--grey); margin-top: 8px; }
+figcaption::before { content: "Figure " counter(fig) ". "; }
+
+.tablewrap { overflow-x: auto; margin: 0 0 28px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; counter-increment: tab; }
+caption { caption-side: top; text-align: left; font-size: 14px; color: var(--grey); padding-bottom: 8px; }
+caption::before { content: "Table " counter(tab) ". "; }
+table.plain { counter-increment: none; }
+th { background: var(--orange); color: #fff; text-align: left; padding: 9px 12px; }
+td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+td:first-child { font-weight: bold; white-space: nowrap; }
+table.wrapfirst td:first-child { white-space: normal; }
+
+code { font-family: Menlo, Consolas, "Courier New", monospace; font-size: 0.9em; background: var(--soft); padding: 1px 5px; border-radius: 3px; }
+pre { background: var(--soft); border-left: 4px solid var(--orange); padding: 14px 16px; overflow-x: auto; margin: 0 0 22px; font-size: 14px; line-height: 1.5; }
+pre code { background: none; padding: 0; font-size: inherit; }
+
+.toc { background: var(--soft); padding: 20px 24px; margin: 36px 0 0; border-radius: 6px; }
+.toc strong { display: block; font-size: 18px; margin-bottom: 8px; }
+.toc ol { margin: 0; padding-left: 22px; columns: 2; column-gap: 40px; }
+.toc a { color: var(--dark); text-decoration: none; }
+.toc a:hover { color: var(--orange); }
+
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 32px 0; }
+.cards a { display: block; text-decoration: none; color: var(--dark); border: 2px solid var(--orange); border-radius: 8px; overflow: hidden; }
+.cards a:hover { box-shadow: 0 4px 18px rgba(0, 0, 0, .15); }
+.cards img { width: 100%; height: auto; display: block; }
+.cards h2 { margin: 18px 20px 6px; }
+.cards p { margin: 0 20px 20px; color: var(--grey); }
+
+footer { border-top: 1px solid var(--line); margin-top: 72px; padding-top: 16px; font-size: 14px; color: var(--grey); }
+@media (max-width: 640px) { .cards { grid-template-columns: 1fr; } .toc ol { columns: 1; } .cover h1 { font-size: 40px; } .cover p.sub { font-size: 22px; } td:first-child { white-space: normal; } }
+@media print { nav.top { display: none; } h1 { break-before: page; } figure, table, pre { break-inside: avoid; } }

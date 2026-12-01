@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP – AI Fundamentals</title>
+<meta name="description" content="An illustrated guide to the Model Context Protocol (MCP) in Claude.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><div><a class="home" href="index.html">AI Fundamentals</a><a class="here" href="mcp.html">MCP</a><a href="skills.html">Skills</a></div></nav>
+<main>
+
+<div class="cover">
+  <h1>MCP</h1>
+  <p class="sub">The Model Context Protocol in Claude</p>
+  <img src="img/mcp_cover.svg" alt="Claude connected through MCP to files, databases and services">
+</div>
+
+<div class="toc"><strong>Contents</strong>
+<ol>
+  <li><a href="#about">About this guide</a></li>
+  <li><a href="#terms">Terms</a></li>
+  <li><a href="#what">What MCP is</a></li>
+  <li><a href="#architecture">Architecture</a></li>
+  <li><a href="#call">How a call works</a></li>
+  <li><a href="#claude-code">MCP in Claude Code</a></li>
+  <li><a href="#apps-api">MCP in the Claude apps and the API</a></li>
+  <li><a href="#security">Security</a></li>
+  <li><a href="#skills">MCP and skills</a></li>
+  <li><a href="#more">Read more</a></li>
+</ol></div>
+
+<h1 id="about">About this guide</h1>
+<p class="lead">The guide describes what MCP is, how it is built and how you use it with Claude.</p>
+<p>The guide is written for readers who use Claude and want to connect it to their own systems. You do not need to know MCP beforehand.</p>
+<div class="tablewrap"><table class="plain">
+<tr><th>Guide</th><th></th></tr>
+<tr><td>Version</td><td>1, December 2026</td></tr>
+<tr><td>Describes</td><td>The MCP specification, revision 2026-07-28, and the documentation for Claude Code, the Claude apps and the Claude API as of December 2026.</td></tr>
+<tr><td>Companion guide</td><td><a href="skills.html">Skills</a></td></tr>
+</table></div>
+
+<h1 id="terms">Terms</h1>
+<p class="lead">The chapter explains the terms that the guide uses.</p>
+<div class="tablewrap"><table>
+<caption>Terms in the guide.</caption>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>MCP</td><td>Model Context Protocol. MCP is an open standard for how an AI application talks to systems outside the application.</td></tr>
+<tr><td>Host</td><td>The host is the AI application that the user works in, for example Claude Code or the Claude app.</td></tr>
+<tr><td>MCP client</td><td>The client is the part of the host that keeps the connection to one MCP server.</td></tr>
+<tr><td>MCP server</td><td>The server is a program that gives the host access to a system, for example a database.</td></tr>
+<tr><td>Tool</td><td>A tool is a function on the server that Claude can call.</td></tr>
+<tr><td>Resource</td><td>A resource is data on the server that the host can read, for example a file.</td></tr>
+<tr><td>Prompt</td><td>A prompt is a ready-made template on the server that the user can start.</td></tr>
+<tr><td>Transport</td><td>The transport is the way the messages travel between client and server.</td></tr>
+<tr><td>stdio</td><td>stdio is the transport for a server that runs as a program on the same computer as the host.</td></tr>
+<tr><td>Streamable HTTP</td><td>Streamable HTTP is the transport for a server that is reached over the network.</td></tr>
+<tr><td>JSON-RPC</td><td>JSON-RPC 2.0 is the message format that MCP uses.</td></tr>
+<tr><td>Connector</td><td>Connector is the name for an MCP server in the Claude apps.</td></tr>
+<tr><td>Scope</td><td>The scope decides who a server in Claude Code applies to: you in one project, everyone in the project, or you in all projects.</td></tr>
+</table></div>
+
+<h1 id="what">1 What MCP is</h1>
+<p class="lead">The chapter describes the problem that MCP solves and what Claude can do with it.</p>
+<p>Claude knows what it learned in training and what is in the conversation. Claude cannot by itself read your database, your tickets or your files. MCP is the standard way to give Claude that access.</p>
+<p>Anthropic introduced MCP in November 2024 as an open standard. Anyone can build an MCP server, and any AI application can use it.</p>
+
+<h2 id="problem">1.1 The problem that MCP solves</h2>
+<p>An AI application that talks directly to a system needs an integration written for exactly that pair. Three applications and three systems need nine integrations. MCP replaces them with one protocol. An application that speaks MCP can use every MCP server, and a server that speaks MCP works in every such application.</p>
+<figure><img src="img/mcp_without_with.svg" alt="Without MCP nine integrations connect three apps to three systems; with MCP each connects once"><figcaption>Integrations without MCP and with MCP.</figcaption></figure>
+
+<h2 id="examples">1.2 What Claude can do with MCP</h2>
+<div class="tablewrap"><table>
+<caption>Examples of MCP servers and what Claude does with them.</caption>
+<tr><th>Server for</th><th>What Claude can do</th></tr>
+<tr><td>A database</td><td>Claude reads the schema and runs queries to answer questions about the data.</td></tr>
+<tr><td>An issue tracker</td><td>Claude reads an issue, implements the change and updates the issue.</td></tr>
+<tr><td>A code host</td><td>Claude reads pull requests, comments on them and creates new ones.</td></tr>
+<tr><td>A monitoring service</td><td>Claude fetches the errors from the last day and looks for the cause in the code.</td></tr>
+<tr><td>Mail and calendar</td><td>Claude finds a message, drafts a reply and suggests a meeting time.</td></tr>
+</table></div>
+
+<h1 id="architecture">2 Architecture</h1>
+<p class="lead">The chapter describes the parts of MCP: host, client and server, what a server offers and how the parts are connected.</p>
+
+<h2 id="roles">2.1 Host, client and server</h2>
+<p>The host is the application that the user works in. The host creates one MCP client for each server that it connects to. Each client talks to exactly one server. The server sits in front of a system and translates between MCP and that system.</p>
+<p>Claude, the model, never talks to a server directly. Claude asks the host to call a tool, and the host sends the call through the right client.</p>
+<figure><img src="img/mcp_architecture.svg" alt="A host with Claude and three MCP clients, each connected to one MCP server in front of a system"><figcaption>A host with three MCP clients, three servers and the systems behind them.</figcaption></figure>
+
+<h2 id="primitives">2.2 Tools, resources and prompts</h2>
+<p>A server offers three kinds of things. They differ in who decides when they are used.</p>
+<figure><img src="img/mcp_primitives.svg" alt="Tools are chosen by the model, resources by the application, prompts by the user"><figcaption>The three things a server offers.</figcaption></figure>
+<div class="tablewrap"><table>
+<caption>What a server offers and the messages that belong to it.</caption>
+<tr><th>Kind</th><th>Messages</th><th>Description</th></tr>
+<tr><td>Tools</td><td><code>tools/list</code>, <code>tools/call</code></td><td>Claude decides when a tool is called. Each tool has a name, a description and a schema for its arguments. Claude reads the description to decide whether the tool fits the task.</td></tr>
+<tr><td>Resources</td><td><code>resources/list</code>, <code>resources/read</code></td><td>The application decides which resources are added to the conversation. In Claude Code you refer to a resource with <code>@</code>.</td></tr>
+<tr><td>Prompts</td><td><code>prompts/list</code>, <code>prompts/get</code></td><td>The user starts a prompt. In Claude Code a prompt appears as a command that starts with <code>/mcp__</code>.</td></tr>
+</table></div>
+<p>A server can also ask the user for information while it works, for example a missing value. The function is called elicitation. The host shows the question, and the user answers or declines.</p>
+
+<h2 id="transports">2.3 Local and remote servers</h2>
+<p>MCP defines two transports. A local server is a program that the host starts on your computer. Host and server exchange messages over the program's standard input and output. A remote server is run by a service on the network. The host reaches it over HTTPS.</p>
+<figure><img src="img/mcp_transport.svg" alt="A local server on the same computer over stdio, and a remote server on the internet over HTTPS"><figcaption>A local server and a remote server.</figcaption></figure>
+<div class="tablewrap"><table>
+<caption>The two transports.</caption>
+<tr><th>Transport</th><th>Where the server runs</th><th>Login</th><th>Typical use</th></tr>
+<tr><td>stdio</td><td>The server runs on your computer, as a program that the host starts.</td><td>The server reads keys from environment variables.</td><td>Files, local databases and tools that need your computer.</td></tr>
+<tr><td>Streamable HTTP</td><td>The server runs at a service on the network.</td><td>The user logs in with OAuth 2.1 in the browser.</td><td>Cloud services such as issue trackers, code hosts and mail.</td></tr>
+</table></div>
+<p>An older transport named HTTP+SSE is deprecated. Use Streamable HTTP for new remote servers.</p>
+
+<h1 id="call">3 How a call works</h1>
+<p class="lead">The chapter describes the messages between client and server, and follows one tool call from question to answer.</p>
+
+<h2 id="messages">3.1 Discovery and use</h2>
+<p>The client first finds out what the server offers. The message <code>server/discover</code> returns the protocol versions and the capabilities of the server. The message <code>tools/list</code> returns the tools, each with a name, a description and a schema. The client then calls a tool with <code>tools/call</code>.</p>
+<figure><img src="img/mcp_messages.svg" alt="The client sends server/discover and tools/list, then tools/call; the server answers each"><figcaption>The messages between client and server.</figcaption></figure>
+<p>The protocol is stateless in revision 2026-07-28. Every request carries the protocol version and the capabilities of the client, and the server accepts or rejects each request by itself. Earlier revisions opened every connection with the messages <code>initialize</code> and <code>notifications/initialized</code>. A server can still answer them for older clients.</p>
+
+<h2 id="steps">3.2 A tool call step by step</h2>
+<figure><img src="img/mcp_call.svg" alt="Sequence from the user's question through Claude, the host, the MCP server and the system, and back"><figcaption>One tool call, from question to answer.</figcaption></figure>
+<ol>
+  <li>The user asks a question.</li>
+  <li>Claude sees that a tool can help and asks the host to call it. Claude writes the arguments.</li>
+  <li>The host asks the user for approval, unless the user has already allowed the tool.</li>
+  <li>The user approves.</li>
+  <li>The client sends <code>tools/call</code> to the server.</li>
+  <li>The server does the work in the system behind it.</li>
+  <li>The system replies to the server.</li>
+  <li>The server returns the result to the client.</li>
+  <li>The host adds the result to the conversation.</li>
+  <li>Claude reads the result and answers the user. Claude can also call more tools first.</li>
+</ol>
+
+<h2 id="json">3.3 The messages</h2>
+<p>The messages are JSON-RPC 2.0. A request has a method and parameters. The response has the same <code>id</code> as the request.</p>
+<p>The client calls the tool <code>get_weather</code>:</p>
+<pre><code>{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "method": "tools/call",
+  "params": {
+    "name": "get_weather",
+    "arguments": { "location": "New York" }
+  }
+}</code></pre>
+<p>The server returns the result:</p>
+<pre><code>{
+  "jsonrpc": "2.0",
+  "id": 2,
+  "result": {
+    "resultType": "complete",
+    "content": [
+      { "type": "text", "text": "Temperature: 72°F. Conditions: Partly cloudy." }
+    ],
+    "isError": false
+  }
+}</code></pre>
+<p>The example leaves out the field <code>_meta</code> in the parameters. A real request carries the protocol version and the capabilities of the client there.</p>
+
+<h1 id="claude-code">4 MCP in Claude Code</h1>
+<p class="lead">The chapter describes how you add a server in Claude Code, where the configuration is stored and how you use the server.</p>
+
+<h2 id="add">4.1 Add a server</h2>
+<p>You add a server with the command <code>claude mcp add</code> in the terminal. A remote server needs a name and a URL:</p>
+<pre><code>claude mcp add --transport http &lt;name&gt; &lt;url&gt;</code></pre>
+<p>A local server needs a name and the command that starts it. The command stands after <code>--</code>:</p>
+<pre><code>claude mcp add --transport stdio --env AIRTABLE_API_KEY=YOUR_KEY airtable -- npx -y airtable-mcp-server</code></pre>
+<div class="tablewrap"><table>
+<caption>Options for <code>claude mcp add</code>.</caption>
+<tr><th>Option</th><th>Meaning</th></tr>
+<tr><td><code>--transport</code></td><td>The option sets the transport: <code>stdio</code> or <code>http</code>. The value <code>sse</code> exists for older servers and is deprecated.</td></tr>
+<tr><td><code>--scope</code></td><td>The option sets who the server applies to: <code>local</code>, <code>project</code> or <code>user</code>. Claude Code uses <code>local</code> if you leave it out.</td></tr>
+<tr><td><code>--env</code></td><td>The option sets an environment variable for a local server, for example a key. You can repeat it.</td></tr>
+<tr><td><code>--header</code></td><td>The option adds an HTTP header for a remote server, for example a token.</td></tr>
+</table></div>
+
+<h2 id="scope">4.2 Where the configuration is stored</h2>
+<p>The scope decides who the server applies to and in which file Claude Code stores it.</p>
+<figure><img src="img/mcp_scope.svg" alt="Local scope: only you in this project; project scope: everyone in the project; user scope: you in all projects"><figcaption>The three scopes in Claude Code.</figcaption></figure>
+<p>A server with project scope is stored in the file <code>.mcp.json</code> in the project root. You commit the file, and everyone who works in the project gets the server. The file looks like this:</p>
+<pre><code>{
+  "mcpServers": {
+    "airtable": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "airtable-mcp-server"],
+      "env": { "AIRTABLE_API_KEY": "${AIRTABLE_API_KEY}" }
+    },
+    "shared-server": {
+      "type": "http",
+      "url": "https://example.com/mcp"
+    }
+  }
+}</code></pre>
+<p>Claude Code replaces <code>${AIRTABLE_API_KEY}</code> with the value of the environment variable. The key itself stays out of the file.</p>
+<p>Claude Code asks before it uses a server from <code>.mcp.json</code> for the first time in an interactive session. A server with the same name in several scopes is taken from the local scope first, then from the project scope, then from the user scope.</p>
+
+<h2 id="use">4.3 Use the server</h2>
+<p>Claude uses the tools of the server when a task needs them. You ask in plain language, for example "Which issues are assigned to me?". Claude Code asks for permission before it calls a tool that you have not allowed.</p>
+<p>The name of a tool has the form <code>mcp__&lt;server&gt;__&lt;tool&gt;</code>. You see the name in the permission prompt, and you use it in permission rules.</p>
+<div class="tablewrap"><table>
+<caption>Commands for MCP servers in Claude Code.</caption>
+<tr><th>Command</th><th>What it does</th></tr>
+<tr><td><code>claude mcp list</code></td><td>The command lists all servers.</td></tr>
+<tr><td><code>claude mcp get &lt;name&gt;</code></td><td>The command shows the configuration of one server.</td></tr>
+<tr><td><code>claude mcp remove &lt;name&gt;</code></td><td>The command removes a server.</td></tr>
+<tr><td><code>/mcp</code></td><td>The command runs inside a session. It shows the status of each server and starts the login to a remote server.</td></tr>
+</table></div>
+
+<h1 id="apps-api">5 MCP in the Claude apps and the API</h1>
+<p class="lead">The chapter describes how MCP servers are used outside Claude Code.</p>
+
+<h2 id="apps">5.1 The Claude apps</h2>
+<p>An MCP server is called a connector in the Claude apps. The apps have a directory of ready-made connectors, for example for mail, calendar and documents. You can also add a remote MCP server of your own as a custom connector. You enter the URL of the server and log in to it.</p>
+<p>The owners of a Team or Enterprise organization add a custom connector for the organization. Each member then connects with their own login. Claude Code can also use the connectors of your Claude account.</p>
+
+<h2 id="api">5.2 The Claude API</h2>
+<p>The Messages API has an MCP connector. You name the remote servers in the field <code>mcp_servers</code> and add a tool of the type <code>mcp_toolset</code> for each server. Anthropic's platform then connects to the server and runs the tool calls. You do not write an MCP client yourself.</p>
+<pre><code>{
+  "model": "claude-sonnet-5-5",
+  "max_tokens": 1024,
+  "mcp_servers": [
+    { "type": "url", "name": "example", "url": "https://example.com/mcp" }
+  ],
+  "tools": [
+    { "type": "mcp_toolset", "mcp_server_name": "example" }
+  ],
+  "messages": [
+    { "role": "user", "content": "Which tools do you have?" }
+  ]
+}</code></pre>
+<p>The MCP connector is in beta. A request needs the header <code>anthropic-beta</code> with the value that the documentation gives.</p>
+
+<h1 id="security">6 Security</h1>
+<p class="lead">The chapter describes the risks of an MCP server and how you limit them.</p>
+<p>An MCP server is software that acts on your behalf. Treat a new server as you treat any program that you install.</p>
+<figure><img src="img/mcp_security.svg" alt="Three risks: the server receives what Claude sends, results can contain steering text, tools can change your systems"><figcaption>Where the risks are.</figcaption></figure>
+<ul>
+  <li>Use servers that you have written yourself or that come from a provider you trust. Anthropic reviews the connectors in its directory against its listing criteria, but Anthropic does not audit the security of any MCP server.</li>
+  <li>Read what a tool is about to do before you approve it. The host shows the name of the tool and its arguments.</li>
+  <li>Be careful with servers that fetch content from outside, such as web pages and issues. The content can contain text that tries to make Claude do something else. The attack is called prompt injection.</li>
+  <li>Give the server a key with the least access that the task needs. A server for reading reports does not need the right to delete.</li>
+  <li>Keep keys out of <code>.mcp.json</code>. Refer to an environment variable in the file.</li>
+  <li>Review the file <code>.mcp.json</code> in a project that you have not created. A local server runs as a program with your rights.</li>
+</ul>
+
+<h1 id="skills">7 MCP and skills</h1>
+<p class="lead">The chapter describes how MCP relates to skills.</p>
+<p>An MCP server gives Claude access to a system. A skill describes how a certain kind of work is done. The two solve different problems, and they work together. A skill for the weekly report describes which numbers the report needs and how the text is written. An MCP server for the sales database gives Claude the numbers.</p>
+<figure><img src="img/compare.svg" alt="A skill gives Claude instructions; an MCP server gives Claude tools and data"><figcaption>A skill and an MCP server in the same task.</figcaption></figure>
+<div class="tablewrap"><table>
+<caption>MCP server and skill compared.</caption>
+<tr><th></th><th>MCP server</th><th>Skill</th></tr>
+<tr><td>Gives Claude</td><td>The server gives Claude tools and data from a system.</td><td>The skill gives Claude instructions, scripts and templates.</td></tr>
+<tr><td>Is</td><td>The server is a running program.</td><td>The skill is a folder with files.</td></tr>
+<tr><td>Is written in</td><td>You write a server in a programming language.</td><td>You write a skill in Markdown.</td></tr>
+<tr><td>Fits when</td><td>Claude needs to reach something outside Claude.</td><td>Claude needs to know how you want the work done.</td></tr>
+</table></div>
+<p>The guide <a href="skills.html">Skills</a> describes skills.</p>
+
+<h1 id="more">Read more</h1>
+<ul>
+  <li><a href="https://modelcontextprotocol.io/">modelcontextprotocol.io</a> – the specification and guides for building servers.</li>
+  <li><a href="https://code.claude.com/docs/en/mcp">MCP in Claude Code</a> – the documentation for Claude Code.</li>
+  <li><a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Custom connectors</a> – the help article for the Claude apps.</li>
+  <li><a href="https://platform.claude.com/docs/en/agents-and-tools/mcp-connector">MCP connector</a> – the documentation for the Claude API.</li>
+  <li><a href="https://www.anthropic.com/news/model-context-protocol">Introducing the Model Context Protocol</a> – Anthropic's announcement from November 2024.</li>
+</ul>
+
+<footer>AI Fundamentals · MCP · Version 1, December 2026 · Carlboms Data</footer>
+</main>
+</body>
+</html>

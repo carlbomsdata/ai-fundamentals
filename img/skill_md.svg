@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="700" viewBox="0 0 1840 700" font-family="Arial, Helvetica, sans-serif">
+<rect width="1840" height="700" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
+<rect x="40" y="40" width="1010" height="620" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
+<rect x="62" y="62" width="966" height="290" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<rect x="62" y="376" width="966" height="262" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="90" y="110" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">---</text>
+<text x="90" y="154" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">name: weekly-report</text>
+<text x="90" y="198" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">description: Writes the weekly report from</text>
+<text x="90" y="242" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">  the sales numbers. Use when the user</text>
+<text x="90" y="286" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">  asks for a weekly report.</text>
+<text x="90" y="330" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">---</text>
+<text x="90" y="374" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve"></text>
+<text x="90" y="418" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve"># Weekly report</text>
+<text x="90" y="462" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve"></text>
+<text x="90" y="506" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">1. Fetch the numbers with scripts/fetch_numbers.py.</text>
+<text x="90" y="550" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">2. Write the report as references/style-guide.md says.</text>
+<text x="90" y="594" font-size="27" fill="#1E1E1E" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">3. Put the text in assets/template.docx.</text>
+<path d="M1028,200 L1090,200" stroke="#E8710A" stroke-width="4" fill="none"/>
+<text x="1110" y="150" font-size="38" font-weight="bold" fill="#1E1E1E" xml:space="preserve">The frontmatter</text>
+<text x="1110" y="200" font-size="29" fill="#4A4A4A" xml:space="preserve">The frontmatter holds the name and</text>
+<text x="1110" y="239" font-size="29" fill="#4A4A4A" xml:space="preserve">the description of the skill. Claude</text>
+<text x="1110" y="278" font-size="29" fill="#4A4A4A" xml:space="preserve">always has it in the conversation and</text>
+<text x="1110" y="317" font-size="29" fill="#4A4A4A" xml:space="preserve">chooses a skill by its description.</text>
+<path d="M1028,500 L1090,500" stroke="#4A4A4A" stroke-width="4" fill="none"/>
+<text x="1110" y="450" font-size="38" font-weight="bold" fill="#1E1E1E" xml:space="preserve">The instructions</text>
+<text x="1110" y="500" font-size="29" fill="#4A4A4A" xml:space="preserve">Claude reads the instructions</text>
+<text x="1110" y="539" font-size="29" fill="#4A4A4A" xml:space="preserve">only when the skill is used.</text></svg>

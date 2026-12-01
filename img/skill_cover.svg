@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="730" viewBox="0 0 1840 730" font-family="Arial, Helvetica, sans-serif">
+<rect width="1840" height="730" fill="#1E1E1E"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
+<rect x="250" y="150" width="520" height="250" rx="8" fill="#1E1E1E" stroke="#FFFFFF" stroke-width="5"/>
+<text x="286" y="212" font-size="38" font-weight="bold" fill="#FFFFFF" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">references/</text>
+<rect x="320" y="240" width="520" height="250" rx="8" fill="#1E1E1E" stroke="#FFFFFF" stroke-width="5"/>
+<text x="356" y="302" font-size="38" font-weight="bold" fill="#FFFFFF" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">scripts/</text>
+<rect x="390" y="330" width="520" height="250" rx="8" fill="#E8710A" stroke="#E8710A" stroke-width="5"/>
+<text x="426" y="392" font-size="38" font-weight="bold" fill="#FFFFFF" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">SKILL.md</text>
+<path d="M430,450 L730,450" stroke="#FFFFFF" stroke-width="6" fill="none"/>
+<path d="M430,484 L670,484" stroke="#FFFFFF" stroke-width="6" fill="none"/>
+<path d="M430,518 L610,518" stroke="#FFFFFF" stroke-width="6" fill="none"/>
+<path d="M960,365 L1230,365" stroke="#FFFFFF" stroke-width="5" fill="none" marker-end="url(#ew)"/>
+<rect x="1240" y="275" width="390" height="180" rx="8" fill="#1E1E1E" stroke="#FFFFFF" stroke-width="4"/>
+<text x="1435" y="376" font-size="50" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Claude</text></svg>

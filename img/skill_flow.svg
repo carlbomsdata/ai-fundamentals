@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="420" viewBox="0 0 1840 420" font-family="Arial, Helvetica, sans-serif">
+<rect width="1840" height="420" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
+<rect x="40" y="80" width="312" height="300" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<circle cx="196" cy="80" r="32" fill="#E8710A"/>
+<text x="196" y="90" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<text x="196" y="160" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">You ask for</text>
+<text x="196" y="200" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">something</text>
+<text x="196" y="276" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">"Write the weekly</text>
+<text x="196" y="310" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">report."</text>
+<path d="M356,230 L398,230" stroke="#E8710A" stroke-width="5" fill="none" marker-end="url(#eo)"/>
+<rect x="402" y="80" width="312" height="300" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<circle cx="558" cy="80" r="32" fill="#E8710A"/>
+<text x="558" y="90" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+<text x="558" y="160" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude picks</text>
+<text x="558" y="200" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">a skill</text>
+<text x="558" y="276" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Claude compares the task</text>
+<text x="558" y="310" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">with the descriptions.</text>
+<path d="M718,230 L760,230" stroke="#E8710A" stroke-width="5" fill="none" marker-end="url(#eo)"/>
+<rect x="764" y="80" width="312" height="300" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<circle cx="920" cy="80" r="32" fill="#E8710A"/>
+<text x="920" y="90" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+<text x="920" y="160" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude reads</text>
+<text x="920" y="200" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">SKILL.md</text>
+<text x="920" y="276" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">The instructions enter</text>
+<text x="920" y="310" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">the conversation.</text>
+<path d="M1080,230 L1122,230" stroke="#E8710A" stroke-width="5" fill="none" marker-end="url(#eo)"/>
+<rect x="1126" y="80" width="312" height="300" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<circle cx="1282" cy="80" r="32" fill="#E8710A"/>
+<text x="1282" y="90" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">4</text>
+<text x="1282" y="160" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude follows</text>
+<text x="1282" y="200" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">the instructions</text>
+<text x="1282" y="276" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Claude reads files</text>
+<text x="1282" y="310" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">and runs scripts.</text>
+<path d="M1442,230 L1484,230" stroke="#E8710A" stroke-width="5" fill="none" marker-end="url(#eo)"/>
+<rect x="1488" y="80" width="312" height="300" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<circle cx="1644" cy="80" r="32" fill="#E8710A"/>
+<text x="1644" y="90" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">5</text>
+<text x="1644" y="180" font-size="30" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">The result</text>
+<text x="1644" y="276" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">The report follows</text>
+<text x="1644" y="310" font-size="23" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">your rules.</text></svg>

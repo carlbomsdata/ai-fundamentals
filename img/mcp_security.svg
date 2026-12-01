@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="600" viewBox="0 0 1840 600" font-family="Arial, Helvetica, sans-serif">
+<rect width="1840" height="600" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
+<rect x="40" y="120" width="340" height="180" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
+<text x="210" y="202" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Your files</text>
+<text x="210" y="244" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">and systems</text>
+<rect x="580" y="120" width="320" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<text x="740" y="202" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude</text>
+<text x="740" y="244" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">in the host</text>
+<rect x="1100" y="120" width="320" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<text x="1260" y="202" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
+<text x="1260" y="244" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">from a third party</text>
+<rect x="1500" y="120" width="300" height="180" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
+<text x="1650" y="183" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Content</text>
+<text x="1650" y="225" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">from outside: web</text>
+<text x="1650" y="263" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">pages, issues, docs</text>
+<path d="M380,210 L580,210" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
+<path d="M900,175 L1100,175" stroke="#E8710A" stroke-width="4" fill="none" marker-end="url(#eo)"/>
+<path d="M1100,245 L900,245" stroke="#E8710A" stroke-width="4" fill="none" marker-end="url(#eo)"/>
+<path d="M1500,210 L1420,210" stroke="#4A4A4A" stroke-width="4" fill="none" marker-end="url(#eg)"/>
+<circle cx="1000" cy="135" r="26" fill="#E8710A"/>
+<text x="1000" y="145" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<circle cx="1000" cy="285" r="26" fill="#E8710A"/>
+<text x="1000" y="295" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+<circle cx="480" cy="170" r="26" fill="#E8710A"/>
+<text x="480" y="180" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+<circle cx="420" cy="400" r="24" fill="#E8710A"/>
+<text x="420" y="410" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+<text x="470" y="410" font-size="30" fill="#1E1E1E" xml:space="preserve">The server receives everything Claude sends to it.</text>
+<circle cx="420" cy="466" r="24" fill="#E8710A"/>
+<text x="420" y="476" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+<text x="470" y="476" font-size="30" fill="#1E1E1E" xml:space="preserve">The result can contain text that tries to steer Claude.</text>
+<circle cx="420" cy="532" r="24" fill="#E8710A"/>
+<text x="420" y="542" font-size="28" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+<text x="470" y="542" font-size="30" fill="#1E1E1E" xml:space="preserve">A tool can change and delete things in your systems.</text></svg>

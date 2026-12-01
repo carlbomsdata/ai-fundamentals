@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="600" viewBox="0 0 1840 600" font-family="Arial, Helvetica, sans-serif">
+<rect width="1840" height="600" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
+<text x="50" y="112" font-size="40" font-weight="bold" fill="#1E1E1E" xml:space="preserve">Level 1</text>
+<text x="50" y="156" font-size="27" fill="#4A4A4A" xml:space="preserve">always in the conversation</text>
+<rect x="420" y="50" width="560" height="140" rx="8" fill="#E8710A" stroke="#E8710A" stroke-width="4"/>
+<text x="456" y="112" font-size="36" font-weight="bold" fill="#FFFFFF" xml:space="preserve">Name and description</text>
+<text x="456" y="156" font-size="28" fill="#FFFFFF" xml:space="preserve">about 100 tokens per skill</text>
+<text x="50" y="292" font-size="40" font-weight="bold" fill="#1E1E1E" xml:space="preserve">Level 2</text>
+<text x="50" y="336" font-size="27" fill="#4A4A4A" xml:space="preserve">when the skill is used</text>
+<rect x="420" y="230" width="960" height="140" rx="8" fill="#FDEBDA" stroke="#E8710A" stroke-width="4"/>
+<text x="456" y="292" font-size="36" font-weight="bold" fill="#1E1E1E" xml:space="preserve">The instructions in SKILL.md</text>
+<text x="456" y="336" font-size="28" fill="#4A4A4A" xml:space="preserve">keep them under 500 lines</text>
+<text x="50" y="472" font-size="40" font-weight="bold" fill="#1E1E1E" xml:space="preserve">Level 3</text>
+<text x="50" y="516" font-size="27" fill="#4A4A4A" xml:space="preserve">when needed</text>
+<rect x="420" y="410" width="1380" height="140" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
+<text x="456" y="472" font-size="36" font-weight="bold" fill="#1E1E1E" xml:space="preserve">Scripts, references and templates</text>
+<text x="456" y="516" font-size="28" fill="#4A4A4A" xml:space="preserve">no limit: Claude reads or runs one file at a time</text></svg>

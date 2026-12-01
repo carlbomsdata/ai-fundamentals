@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skills – AI Fundamentals</title>
+<meta name="description" content="An illustrated guide to Agent Skills in Claude.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="top"><div><a class="home" href="index.html">AI Fundamentals</a><a href="mcp.html">MCP</a><a class="here" href="skills.html">Skills</a></div></nav>
+<main>
+
+<div class="cover">
+  <h1>Skills</h1>
+  <p class="sub">Agent Skills in Claude</p>
+  <img src="img/skill_cover.svg" alt="A skill folder with SKILL.md, scripts and references, read by Claude">
+</div>
+
+<div class="toc"><strong>Contents</strong>
+<ol>
+  <li><a href="#about">About this guide</a></li>
+  <li><a href="#terms">Terms</a></li>
+  <li><a href="#what">What a skill is</a></li>
+  <li><a href="#structure">Structure</a></li>
+  <li><a href="#use">How a skill is used</a></li>
+  <li><a href="#where">Where skills live</a></li>
+  <li><a href="#write">Write your own skill</a></li>
+  <li><a href="#security">Security</a></li>
+  <li><a href="#mcp">Skills and MCP</a></li>
+  <li><a href="#more">Read more</a></li>
+</ol></div>
+
+<h1 id="about">About this guide</h1>
+<p class="lead">The guide describes what a skill is, how it is built, how Claude uses it and how you write your own.</p>
+<p>The guide is written for readers who use Claude and want it to do recurring work the same way every time. You do not need to know skills beforehand.</p>
+<div class="tablewrap"><table class="plain">
+<tr><th>Guide</th><th></th></tr>
+<tr><td>Version</td><td>1, December 2026</td></tr>
+<tr><td>Describes</td><td>Agent Skills as documented for Claude Code, the Claude apps and the Claude API in December 2026.</td></tr>
+<tr><td>Companion guide</td><td><a href="mcp.html">MCP</a></td></tr>
+</table></div>
+
+<h1 id="terms">Terms</h1>
+<p class="lead">The chapter explains the terms that the guide uses.</p>
+<div class="tablewrap"><table>
+<caption>Terms in the guide.</caption>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Skill</td><td>A skill is a folder with instructions, scripts and templates that teach Claude one kind of work.</td></tr>
+<tr><td><code>SKILL.md</code></td><td><code>SKILL.md</code> is the file in the folder that holds the instructions.</td></tr>
+<tr><td>Frontmatter</td><td>The frontmatter is the first lines of <code>SKILL.md</code>, between two lines with <code>---</code>. It holds the name and the description.</td></tr>
+<tr><td>Description</td><td>The description says what the skill does and when Claude is to use it.</td></tr>
+<tr><td>Context window</td><td>The context window is the text that Claude has in front of it during a conversation. Its size is limited.</td></tr>
+<tr><td>Token</td><td>A token is the unit that text is measured in. One token is about three quarters of an English word.</td></tr>
+<tr><td>Progressive disclosure</td><td>Progressive disclosure means that Claude loads a skill in steps and only reads what the task needs.</td></tr>
+<tr><td>Code execution</td><td>Code execution is the environment where Claude runs scripts.</td></tr>
+<tr><td>Plugin</td><td>A plugin is a package for Claude Code that can contain skills and other extensions.</td></tr>
+</table></div>
+
+<h1 id="what">1 What a skill is</h1>
+<p class="lead">The chapter describes what a skill is and gives examples.</p>
+<p>Claude is good at general work. Claude does not know how your team writes its reports, which template you use or which checks you run before a release. A skill holds that knowledge. You write it once, and Claude uses it each time the work comes up.</p>
+<p>A skill is a folder. The folder holds a file named <code>SKILL.md</code> with instructions. The folder can also hold scripts that Claude runs, references that Claude reads and templates that Claude uses in the result.</p>
+<figure><img src="img/skill_folder.svg" alt="A folder weekly-report with SKILL.md, scripts, references and assets"><figcaption>A skill is a folder. Only <code>SKILL.md</code> is required.</figcaption></figure>
+<p>Anthropic introduced Agent Skills in October 2025 and has published the format as an open standard at <a href="https://agentskills.io">agentskills.io</a>.</p>
+
+<h2 id="examples">1.1 Examples</h2>
+<p>Anthropic provides ready-made skills for documents. Claude uses them when you ask for a file of that kind.</p>
+<div class="tablewrap"><table>
+<caption>Examples of skills.</caption>
+<tr><th>Skill</th><th>From</th><th>What it teaches Claude</th></tr>
+<tr><td><code>docx</code></td><td>Anthropic</td><td>The skill teaches Claude to create and edit Word documents.</td></tr>
+<tr><td><code>xlsx</code></td><td>Anthropic</td><td>The skill teaches Claude to create and edit Excel workbooks.</td></tr>
+<tr><td><code>pptx</code></td><td>Anthropic</td><td>The skill teaches Claude to create and edit PowerPoint presentations.</td></tr>
+<tr><td><code>pdf</code></td><td>Anthropic</td><td>The skill teaches Claude to read, create and fill in PDF files.</td></tr>
+<tr><td>Weekly report</td><td>You</td><td>The skill describes which numbers the report needs, how the text is written and which template it goes in.</td></tr>
+<tr><td>Code review</td><td>You</td><td>The skill lists what your team checks in a review and how findings are reported.</td></tr>
+<tr><td>Release</td><td>You</td><td>The skill describes the steps of a release and holds the script that runs the checks.</td></tr>
+</table></div>
+
+<h1 id="structure">2 Structure</h1>
+<p class="lead">The chapter describes the file <code>SKILL.md</code> and the other files in the folder.</p>
+
+<h2 id="skillmd">2.1 The file SKILL.md</h2>
+<p>The file has two parts. The frontmatter at the top holds the name and the description. The instructions follow below it, written in Markdown.</p>
+<figure><img src="img/skill_md.svg" alt="SKILL.md with the frontmatter (name, description) and the instructions below it"><figcaption>The two parts of <code>SKILL.md</code>.</figcaption></figure>
+<div class="tablewrap"><table>
+<caption>The fields in the frontmatter.</caption>
+<tr><th>Field</th><th>Rules</th><th>Purpose</th></tr>
+<tr><td><code>name</code></td><td>The name has at most 64 characters: lowercase letters, digits and hyphens. Claude Code uses the name of the folder if the field is missing.</td><td>The name identifies the skill. In Claude Code you start the skill with <code>/name</code>.</td></tr>
+<tr><td><code>description</code></td><td>The description has at most 1,024 characters.</td><td>The description says what the skill does and when Claude is to use it. Claude chooses a skill by this text.</td></tr>
+</table></div>
+<p>Claude Code reads more fields. The most used ones are these:</p>
+<div class="tablewrap"><table>
+<caption>Optional fields in Claude Code.</caption>
+<tr><th>Field</th><th>Effect</th></tr>
+<tr><td><code>allowed-tools</code></td><td>The field lists tools that Claude may use without asking while the skill is active.</td></tr>
+<tr><td><code>disable-model-invocation</code></td><td>The value <code>true</code> means that only you can start the skill. Use it for work with side effects, such as a release.</td></tr>
+<tr><td><code>user-invocable</code></td><td>The value <code>false</code> means that only Claude can start the skill. The skill does not appear as a command.</td></tr>
+<tr><td><code>argument-hint</code></td><td>The field shows which arguments the command expects, for example <code>[issue-number]</code>.</td></tr>
+<tr><td><code>context</code></td><td>The value <code>fork</code> runs the skill in a subagent with its own context window.</td></tr>
+<tr><td><code>model</code></td><td>The field sets the model that runs the skill.</td></tr>
+</table></div>
+<p>A skill that you upload to the Claude apps or the API accepts only the fields <code>name</code>, <code>description</code>, <code>license</code>, <code>compatibility</code>, <code>metadata</code> and <code>allowed-tools</code>.</p>
+
+<h2 id="files">2.2 Scripts, references and assets</h2>
+<p>The instructions in <code>SKILL.md</code> point to the other files in the folder. Claude opens a file when the instructions tell it to.</p>
+<div class="tablewrap"><table>
+<caption>The other files in the folder.</caption>
+<tr><th>Folder</th><th>Holds</th><th>How Claude uses it</th></tr>
+<tr><td><code>scripts/</code></td><td>The folder holds programs, for example in Python.</td><td>Claude runs the script. Only the output of the script enters the conversation, not the code. A script gives the same result every time.</td></tr>
+<tr><td><code>references/</code></td><td>The folder holds documents with detail, for example a style guide or an API description.</td><td>Claude reads the document when the task needs it.</td></tr>
+<tr><td><code>assets/</code></td><td>The folder holds templates, images and fonts.</td><td>Claude uses the file in the result without reading it into the conversation.</td></tr>
+</table></div>
+<p>The names of the folders are a convention. Claude finds a file through the path that the instructions give.</p>
+
+<h1 id="use">3 How a skill is used</h1>
+<p class="lead">The chapter describes how Claude loads a skill in three levels and what happens from request to result.</p>
+
+<h2 id="levels">3.1 Three levels</h2>
+<p>Claude does not read a whole skill at once. The name and the description are always in the conversation. Claude reads the instructions when the skill is used. Claude reads or runs the other files when the instructions call for them. The design is called progressive disclosure.</p>
+<figure><img src="img/skill_levels.svg" alt="Level 1: name and description, always loaded. Level 2: SKILL.md, when used. Level 3: other files, when needed"><figcaption>The three levels of a skill.</figcaption></figure>
+<p>The design lets you install many skills. A skill that is not used costs about 100 tokens. A skill can hold large references, because Claude only reads the one that the task needs.</p>
+
+<h2 id="flow">3.2 From request to result</h2>
+<figure><img src="img/skill_flow.svg" alt="Five steps: you ask, Claude picks a skill, Claude reads SKILL.md, Claude follows the instructions, the result"><figcaption>What happens when a skill is used.</figcaption></figure>
+<ol>
+  <li>You ask Claude for something.</li>
+  <li>Claude compares the task with the descriptions of all skills and picks the one that fits.</li>
+  <li>Claude reads <code>SKILL.md</code>. The instructions enter the conversation.</li>
+  <li>Claude follows the instructions. Claude reads the references and runs the scripts that the instructions name.</li>
+  <li>Claude delivers the result.</li>
+</ol>
+<p>You can also start a skill yourself. In Claude Code you type <code>/</code> and the name of the skill.</p>
+
+<h2 id="context">3.3 Space in the conversation</h2>
+<p>The context window is limited, and everything in it competes for Claude's attention. The descriptions of all skills take a small, fixed part. The instructions of a skill take space only while the skill is used.</p>
+<figure><img src="img/skill_context.svg" alt="The context window before a skill is used and when it is used: SKILL.md is added only when used"><figcaption>The context window before and during the use of a skill. The widths are not to scale.</figcaption></figure>
+<p>Keep <code>SKILL.md</code> under 500 lines. Move detail to files in <code>references/</code>, and say in the instructions when Claude is to read each file.</p>
+
+<h1 id="where">4 Where skills live</h1>
+<p class="lead">The chapter describes where you put a skill in Claude Code, in the Claude apps and in the API.</p>
+
+<h2 id="claude-code">4.1 Claude Code</h2>
+<p>Claude Code looks for skills in four places. The place decides who the skill applies to.</p>
+<figure><img src="img/skill_locations.svg" alt="Personal: ~/.claude/skills. Project: .claude/skills. Plugin: skills in the plugin. Organization: managed settings"><figcaption>The places where Claude Code finds skills.</figcaption></figure>
+<p>Each skill is a folder with its own <code>SKILL.md</code>, for example <code>.claude/skills/weekly-report/SKILL.md</code>. You commit a project skill together with the code, and everyone who works in the project gets it.</p>
+<p>The organization's skill wins over a personal skill with the same name, and a personal skill wins over a project skill. A skill from a plugin has the name of the plugin in front, for example <code>/my-plugin:review</code>.</p>
+<p>Custom commands in <code>.claude/commands/</code> have been merged into skills. Existing command files still work. Write new ones as skills.</p>
+
+<h2 id="apps">4.2 The Claude apps</h2>
+<p>The ready-made skills for documents are active without any setup. You upload your own skill as a ZIP file in the settings. Code execution has to be turned on, because the skill runs there.</p>
+<p>A skill that you upload in the Claude apps is not available in Claude Code or in the API. You add the skill separately in each product.</p>
+
+<h2 id="api">4.3 The Claude API</h2>
+<p>You name the skills of a request in the field <code>container</code> and add the code execution tool. A request can name up to 20 skills. You upload your own skill through the Skills API at <code>/v1/skills</code>.</p>
+<pre><code>{
+  "model": "claude-sonnet-5-5",
+  "max_tokens": 4096,
+  "container": {
+    "skills": [
+      { "type": "anthropic", "skill_id": "pptx", "version": "latest" }
+    ]
+  },
+  "tools": [
+    { "type": "code_execution_20250825", "name": "code_execution" }
+  ],
+  "messages": [
+    { "role": "user", "content": "Make a five-slide presentation about MCP." }
+  ]
+}</code></pre>
+<p>A skill in the API runs in a closed environment without network access. A script cannot install packages while it runs.</p>
+
+<h1 id="write">5 Write your own skill</h1>
+<p class="lead">The chapter describes how you write a skill, what makes a description work and how you test the result.</p>
+
+<h2 id="loop">5.1 The way of working</h2>
+<p>Start with work that you have explained to Claude more than once. Write down what you said. Try the skill on real tasks and read what Claude produces. Each mistake shows what the instructions lack.</p>
+<figure><img src="img/skill_loop.svg" alt="A loop: write a draft, try it, read the result, sharpen the instructions"><figcaption>The loop for writing a skill.</figcaption></figure>
+
+<h2 id="description">5.2 The description</h2>
+<p>The description decides whether Claude uses the skill. Claude only has the description to go by when it chooses. Say what the skill does and when Claude is to use it. Use the words that a user would use in the request.</p>
+<div class="tablewrap"><table class="wrapfirst">
+<caption>A weak and a good description.</caption>
+<tr><th>Description</th><th>Why</th></tr>
+<tr><td>Helps with reports.</td><td>The description is weak. It does not say which reports or when. Claude cannot tell the skill from general writing.</td></tr>
+<tr><td>Writes the weekly sales report from the numbers in the sales database. Use when the user asks for the weekly report, the sales summary or the numbers for the Monday meeting.</td><td>The description is good. It says what the skill produces, what it starts from and which requests it answers.</td></tr>
+</table></div>
+
+<h2 id="instructions">5.3 The instructions</h2>
+<ul>
+  <li>Write what Claude does not already know. Claude knows how to write Python. Claude does not know your column names.</li>
+  <li>Give the reason for a rule. Claude follows a rule better when it knows the purpose, and it handles cases that the rule did not foresee.</li>
+  <li>Give an example of a good result. One example says more than a paragraph of description.</li>
+  <li>Put steps that must be exact in a script. A script gives the same result every time.</li>
+  <li>Point to the references and say when each one is needed: "Read <code>references/style-guide.md</code> before you write the summary."</li>
+  <li>Keep one skill to one kind of work. Two kinds of work are two skills.</li>
+</ul>
+
+<h2 id="example">5.4 A complete example</h2>
+<p>The file below is a complete skill for Claude Code. Save it as <code>.claude/skills/weekly-report/SKILL.md</code>.</p>
+<pre><code>---
+name: weekly-report
+description: Writes the weekly sales report from the numbers in the sales
+  database. Use when the user asks for the weekly report, the sales summary
+  or the numbers for the Monday meeting.
+---
+
+# Weekly report
+
+The report goes to the management team on Monday morning. They read it on
+their phones, so keep it to one page.
+
+## Steps
+
+1. Run `scripts/fetch_numbers.py --week &lt;week&gt;`. The script prints the
+   numbers as JSON. Use last week if the user gives no week.
+2. Read `references/style-guide.md` before you write.
+3. Write the report with these headings: Summary, Sales by region,
+   Deviations, Next week.
+4. Compare each number with the same week last year. Mention a deviation
+   only if it is larger than 10 percent, because smaller ones are noise.
+5. Fill in `assets/template.docx` and save the file as
+   `weekly-report-&lt;year&gt;-w&lt;week&gt;.docx`.
+
+## Example of a summary
+
+Sales were 4.2 million, 6 percent above the same week last year. The
+north region is 14 percent below plan after the delayed delivery.
+</code></pre>
+
+<h1 id="security">6 Security</h1>
+<p class="lead">The chapter describes the risks of a skill and how you limit them.</p>
+<p>A skill gives Claude instructions and code to run. Treat a new skill as you treat any program that you install.</p>
+<ul>
+  <li>Use skills that you have written yourself or that come from a source you trust.</li>
+  <li>Read all files in a skill before you install it: <code>SKILL.md</code>, the scripts and the references. Look for instructions that do not fit the stated purpose.</li>
+  <li>Be careful with a skill that fetches content from the network. The content can contain instructions that Claude follows.</li>
+  <li>Remember that a skill in Claude Code runs with your rights and your network access.</li>
+  <li>Keep keys and passwords out of the skill. A project skill is committed with the code.</li>
+  <li>Use a hook for a rule that must never be broken. An instruction in a skill is a request to Claude, not a guarantee.</li>
+</ul>
+
+<h1 id="mcp">7 Skills and MCP</h1>
+<p class="lead">The chapter describes how skills relate to MCP and to the other ways of extending Claude.</p>
+<p>A skill describes how a certain kind of work is done. An MCP server gives Claude access to a system outside Claude. The two work together: the skill for the weekly report describes the report, and an MCP server for the sales database gives Claude the numbers.</p>
+<figure><img src="img/compare.svg" alt="A skill gives Claude instructions; an MCP server gives Claude tools and data"><figcaption>A skill and an MCP server in the same task.</figcaption></figure>
+<div class="tablewrap"><table>
+<caption>The ways of extending Claude Code.</caption>
+<tr><th>Extension</th><th>What it is</th><th>When it is loaded</th><th>Fits when</th></tr>
+<tr><td><code>CLAUDE.md</code></td><td>The file holds the conventions of the project.</td><td>Claude Code loads the whole file in every session.</td><td>Claude needs to know something in all work in the project.</td></tr>
+<tr><td>Skill</td><td>The skill holds instructions, scripts and templates for one kind of work.</td><td>Claude Code loads the description in every session and the rest when the skill is used.</td><td>Claude needs to know how one kind of work is done.</td></tr>
+<tr><td>MCP server</td><td>The server gives access to a system outside Claude.</td><td>Claude Code loads the names of the tools at the start and the details when a tool is needed.</td><td>Claude needs to reach data or do things in another system.</td></tr>
+<tr><td>Subagent</td><td>The subagent is a separate Claude with its own context window.</td><td>Claude Code starts the subagent for one task. The subagent returns a summary.</td><td>A task produces much text that the main conversation does not need.</td></tr>
+<tr><td>Hook</td><td>The hook is a script that runs at a fixed point, for example before a file is edited.</td><td>Claude Code runs the hook every time the point is reached.</td><td>A rule must hold every time, without exception.</td></tr>
+<tr><td>Plugin</td><td>The plugin is a package with skills, hooks, subagents and MCP servers.</td><td>Claude Code loads each part in its own way.</td><td>You want to share a set of extensions with others.</td></tr>
+</table></div>
+<p>The guide <a href="mcp.html">MCP</a> describes MCP.</p>
+
+<h1 id="more">Read more</h1>
+<ul>
+  <li><a href="https://code.claude.com/docs/en/skills">Skills in Claude Code</a> – the documentation for Claude Code.</li>
+  <li><a href="https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview">Agent Skills overview</a> – the documentation for the Claude API and the Claude apps.</li>
+  <li><a href="https://agentskills.io">agentskills.io</a> – the open standard.</li>
+  <li><a href="https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills">Equipping agents for the real world with Agent Skills</a> – Anthropic's article from October 2025.</li>
+  <li><a href="https://code.claude.com/docs/en/features-overview">Extend Claude Code</a> – the overview that compares the extensions.</li>
+</ul>
+
+<footer>AI Fundamentals · Skills · Version 1, December 2026 · Carlboms Data</footer>
+</main>
+</body>
+</html>
