@@ -1,1 +1,1 @@
-# ai-concepts
+# ai-fundamentals
