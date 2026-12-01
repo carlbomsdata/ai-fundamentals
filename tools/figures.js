@@ -178,6 +178,75 @@ F.skill_cover = () => { const b = [], n = ['references/', 'scripts/', 'SKILL.md'
   b.push(ln(960, 365, 1230, 365, { k: 'w', sw: 5 }), card(1240, 275, 390, 180, 'Claude', [], { c: WH, f: D, tc: WH, ts: 50 }));
   return svg(1840, 730, b, D); };
 
+// ------------------------------------------------------------------------------------------------ Plan
+const check = (x, y) => `<path d="M${x - 14},${y} L${x - 4},${y + 11} L${x + 15},${y - 12}" stroke="${D}" stroke-width="5" fill="none"/>`;
+const cross = (x, y) => `<path d="M${x - 12},${y - 12} L${x + 12},${y + 12} M${x + 12},${y - 12} L${x - 12},${y + 12}" stroke="${G}" stroke-width="5" fill="none"/>`;
+
+F.plan_without_with = () => { const b = [];
+  b.push(t(460, 75, 'Without a plan', { s: 40, b: 1, a: 'm' }), t(1380, 75, 'With a plan', { s: 40, b: 1, a: 'm' }), ln(920, 30, 920, 540, { k: 'g', sw: 2, end: false, d: 1 }));
+  ['Request', 'Code', 'Wrong result'].forEach((s, i) => { const x = 50 + i * 290; b.push(card(x, 170, 230, 100, s, [], { ts: 30, c: i === 2 ? G : D, sw: i === 2 ? 3 : 4 })); if (i) b.push(ln(x - 60, 220, x, 220)); });
+  b.push(`<path d="M745,270 L745,340 L455,340 L455,272" stroke="${B}" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>`, lab(600, 350, 'redo', { c: B, s: 26 }));
+  b.push(tl(460, 450, ['Claude starts to write at once. You find', 'the misunderstanding in the code.'], { c: G, a: 'm' }));
+  ['Request', 'Plan', 'Approval', 'Code'].forEach((s, i) => { const x = 960 + i * 215; b.push(card(x, 170, 175, 100, s, [], { ts: 30 })); if (i) b.push(ln(x - 40, 220, x, 220)); });
+  b.push(tl(1380, 450, ['You find the misunderstanding in the plan,', 'before any code is written.'], { c: G, a: 'm' }));
+  return svg(1840, 560, b); };
+
+F.plan_when = () => { const b = [];
+  b.push(card(570, 40, 700, 120, 'Can you describe the change in one sentence?', [], { ts: 30 }),
+    ln(760, 160, 480, 300), ln(1080, 160, 1360, 300), lab(620, 240, 'Yes', { b: 1 }), lab(1220, 240, 'No', { b: 1 }),
+    card(120, 300, 720, 190, 'Skip the plan', ['a typo, a renamed variable,', 'one more log line'], { ts: 38, c: G, sw: 3 }),
+    card(1000, 300, 720, 190, 'Plan first', ['several files, unfamiliar code,', 'more than one way to do it'], { ts: 38 }));
+  return svg(1840, 530, b); };
+
+F.plan_flow = () => { const b = [], S = [
+    [['You switch to', 'plan mode'], []], [['You describe', 'the task'], []], [['Claude explores'], ['Claude reads the code', 'and asks questions.']],
+    [['Claude presents', 'the plan'], []], [['You review'], ['You approve, or you', 'ask for changes.']], [['Claude writes', 'the code'], []]];
+  S.forEach((s, i) => { const x = 40 + i * 300, m = x + 131, n = s[1].length;
+    if (i) b.push(ln(x - 38, 200, x - 2, 200, { sw: 4 }));
+    b.push(box(x, 80, 262, 240), dot(m, 80, String(i + 1), 30), tl(m, (s[0].length === 1 ? 190 : 170) - (n ? 26 : 0) + 12, s[0], { s: 29, b: 1, a: 'm', lh: 38 }), tl(m, 262, s[1], { s: 22, c: G, a: 'm', lh: 30 })); });
+  b.push(`<path d="M1371,320 L1371,390 L771,390 L771,322" stroke="${B}" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>`, lab(1071, 400, 'changes to the plan', { c: B, s: 26 }));
+  return svg(1840, 450, b); };
+
+F.plan_anatomy = () => { const b = [], rows = ['# Plan: export orders as CSV', '', '## Context', 'The orders page has no export. Finance', 'copies the table by hand every month.', '', '## Changes', '- api/orders.py: add GET /orders/export', '- web/orders.tsx: add the Export button', '- tests/test_orders.py: cover the export', '', '## Verification', 'Run the tests. Export March and compare', 'the row count with the page.'];
+  b.push(box(40, 40, 1010, 660, { c: G, sw: 3 }));
+  rows.forEach((r, i) => b.push(t(90, 112 + i * 42, r, { m: 1, s: 27, b: r[0] === '#' })));
+  [[2, 4, 'Why', ['The goal and the background. You', 'need them to judge the plan.']], [6, 9, 'What', ['The files that change, and what', 'changes in each of them.']], [11, 13, 'How to check', ['The way to see that the work', 'is done and correct.']]]
+    .forEach(g => { const y1 = 112 + g[0] * 42 - 30, y2 = 112 + g[1] * 42 + 12, m = (y1 + y2) / 2;
+      b.push(ln(1085, y1, 1085, y2, { k: 'o', sw: 6, end: false }), t(1120, m - 22, g[2], { s: 38, b: 1 }), tl(1120, m + 22, g[3], { s: 29, c: G })); });
+  return svg(1840, 740, b); };
+
+F.plan_cover = () => { const b = [];
+  b.push(box(300, 170, 560, 390, { c: WH, f: WH, sw: 5 }), t(350, 250, 'Plan', { s: 50, b: 1, c: D }));
+  [0, 1, 2].forEach(i => { const y = 320 + i * 76; b.push(box(350, y - 26, 40, 40, { c: D, f: WH, sw: 5, rx: 4 }), ln(420, y - 6, 420 + [360, 300, 330][i], y - 6, { k: 'd', sw: 6, end: false }));
+    if (i < 2) b.push(`<path d="M359,${y - 6} L368,${y + 3} L382,${y - 16}" stroke="${D}" stroke-width="5" fill="none"/>`); });
+  b.push(ln(960, 365, 1230, 365, { k: 'w', sw: 5 }), card(1240, 275, 390, 180, 'Claude', [], { c: WH, f: D, tc: WH, ts: 50 }));
+  return svg(1840, 730, b, D); };
+
+F.plan_modes = () => { const b = [], C = [
+    ['Manual', 'default', ['Claude asks before', 'each edit and command.']], ['Accept edits', 'acceptEdits', ['Claude edits files', 'without asking.']],
+    ['Plan', 'plan', ['Claude explores and', 'writes a plan.', 'Claude does not edit.']], ['Auto', 'auto', ['Claude works without', 'asking. A classifier', 'reviews each action.']]];
+  C.forEach((c, i) => { const x = 40 + i * 460, m = x + 190;
+    if (i) b.push(ln(x - 76, 200, x - 4, 200));
+    b.push(box(x, 50, 380, 300, { f: i === 2 ? TINT : WH }), t(m, 122, c[0], { s: 40, b: 1, a: 'm' }), t(m, 168, c[1], { m: 1, s: 26, c: B, a: 'm' }), tl(m, 232, c[2], { a: 'm', s: 27, c: G, lh: 36 })); });
+  b.push(`<path d="M1610,350 L1610,420 L230,420 L230,352" stroke="${B}" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>`, lab(920, 430, 'Shift+Tab moves to the next mode', { c: B, s: 26 }));
+  return svg(1840, 480, b); };
+
+F.plan_allowed = () => { const b = [], yes = ['Claude reads files and searches the code.', 'Claude runs shell commands to explore.', 'Claude asks you questions.', 'Claude writes the plan.'];
+  b.push(box(40, 40, 860, 380), t(90, 112, 'In plan mode', { s: 40, b: 1 }), box(940, 40, 860, 380, { c: G, sw: 3 }), t(990, 112, 'Not in plan mode', { s: 40, b: 1 }));
+  yes.forEach((s, i) => b.push(check(108, 178 + i * 60), t(150, 190 + i * 60, s, { s: 30 })));
+  b.push(cross(1008, 178), t(1050, 190, 'Claude does not edit your source files.', { s: 30 }), tl(1050, 270, ['The edits stay blocked until', 'you approve the plan.'], { s: 29, c: G }));
+  return svg(1840, 460, b); };
+
+F.plan_approve = () => { const b = [], C = [
+    ['Yes, and use auto mode', ['Claude carries out the plan', 'without asking.']], ['Yes, manually approve edits', ['Claude carries out the plan.', 'You review each edit.']], ['No, keep planning', ['Claude stays in plan mode.', 'You say what to change.']]];
+  C.forEach((c, i) => { const x = 40 + i * 600; b.push(ln(920, 130, x + 280, 240), card(x, 240, 560, 180, c[0], c[1], { ts: 32, c: i === 2 ? G : D, sw: i === 2 ? 3 : 4 })); });
+  b.push(card(640, 30, 560, 100, 'Claude presents the plan', [], { ts: 34, f: D, tc: WH }));
+  return svg(1840, 460, b); };
+
+F.plan_spec = () => { const b = [], C = [['Interview', ['Claude asks you questions', 'until the task is clear.']], ['SPEC.md', ['Claude writes the', 'specification to a file.']], ['Fresh session', ['Claude builds from the file,', 'with an empty context window.']]];
+  C.forEach((c, i) => { const x = 60 + i * 620; if (i) b.push(ln(x - 136, 180, x - 4, 180, { k: 'o', sw: 5 })); b.push(card(x, 80, 480, 200, c[0], c[1], { ts: 40 }), dot(x + 240, 80, String(i + 1), 30)); });
+  return svg(1840, 330, b); };
+
 const dir = path.join(__dirname, '../img'), pi = process.argv.indexOf('--png'), png = pi > 0 && process.argv[pi + 1];
 Object.keys(F).forEach(n => { const f = path.join(dir, n + '.svg'); fs.writeFileSync(f, F[n]());
   if (png) execFileSync('rsvg-convert', ['-w', '920', f, '-o', path.join(png, n + '.png')]); });

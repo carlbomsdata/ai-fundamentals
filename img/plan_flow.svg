@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="450" viewBox="0 0 1840 450" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="450" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<rect x="40" y="80" width="262" height="240" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<circle cx="171" cy="80" r="30" fill="#111111"/>
+<text x="171" y="90" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">1</text>
+<text x="171" y="182" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">You switch to</text>
+<text x="171" y="220" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">plan mode</text>
+<path d="M302,200 L338,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="340" y="80" width="262" height="240" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<circle cx="471" cy="80" r="30" fill="#111111"/>
+<text x="471" y="90" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">2</text>
+<text x="471" y="182" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">You describe</text>
+<text x="471" y="220" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">the task</text>
+<path d="M602,200 L638,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="640" y="80" width="262" height="240" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<circle cx="771" cy="80" r="30" fill="#111111"/>
+<text x="771" y="90" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">3</text>
+<text x="771" y="176" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude explores</text>
+<text x="771" y="262" font-size="22" fill="#666666" text-anchor="middle" xml:space="preserve">Claude reads the code</text>
+<text x="771" y="292" font-size="22" fill="#666666" text-anchor="middle" xml:space="preserve">and asks questions.</text>
+<path d="M902,200 L938,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="940" y="80" width="262" height="240" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<circle cx="1071" cy="80" r="30" fill="#111111"/>
+<text x="1071" y="90" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">4</text>
+<text x="1071" y="182" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude presents</text>
+<text x="1071" y="220" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">the plan</text>
+<path d="M1202,200 L1238,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="1240" y="80" width="262" height="240" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<circle cx="1371" cy="80" r="30" fill="#111111"/>
+<text x="1371" y="90" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">5</text>
+<text x="1371" y="176" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">You review</text>
+<text x="1371" y="262" font-size="22" fill="#666666" text-anchor="middle" xml:space="preserve">You approve, or you</text>
+<text x="1371" y="292" font-size="22" fill="#666666" text-anchor="middle" xml:space="preserve">ask for changes.</text>
+<path d="M1502,200 L1538,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="1540" y="80" width="262" height="240" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<circle cx="1671" cy="80" r="30" fill="#111111"/>
+<text x="1671" y="90" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">6</text>
+<text x="1671" y="182" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude writes</text>
+<text x="1671" y="220" font-size="29" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">the code</text>
+<path d="M1371,320 L1371,390 L771,390 L771,322" stroke="#2563eb" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>
+<rect x="927.62" y="374" width="286.76" height="38" fill="#ffffff"/>
+<text x="1071" y="400" font-size="26" fill="#2563eb" text-anchor="middle" xml:space="preserve">changes to the plan</text></svg>

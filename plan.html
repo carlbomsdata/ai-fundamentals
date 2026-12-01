@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Plan – Claude Fundamentals</title>
+<meta name="description" content="An illustrated guide to planning with Claude Code: plan mode, from task to approved plan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div><a class="brand" href="index.html">Claude Fundamentals</a><a href="mcp.html">MCP</a><a href="skills.html">Skills</a><a class="here" href="plan.html">Plan</a></div></header>
+<main>
+
+<div class="cover">
+  <h1>Plan</h1>
+  <p class="sub">Plan mode in Claude Code</p>
+  <img src="img/plan_cover.svg" alt="A plan with a checklist, handed to Claude">
+</div>
+
+<div class="toc"><strong>Contents</strong>
+<ol>
+  <li><a href="#about">About this guide</a></li>
+  <li><a href="#terms">Terms</a></li>
+  <li><a href="#why">Why plan</a></li>
+  <li><a href="#mode">Plan mode</a></li>
+  <li><a href="#make">From task to plan</a></li>
+  <li><a href="#approve">Approve the plan</a></li>
+  <li><a href="#stored">Where the plan is stored</a></li>
+  <li><a href="#larger">Larger tasks</a></li>
+  <li><a href="#others">Plan, skills and MCP</a></li>
+  <li><a href="#more">Read more</a></li>
+</ol></div>
+
+<h1 id="about">About this guide</h1>
+<p class="lead">The guide describes why you let Claude plan before it writes code, how plan mode works in Claude Code and how you review and approve a plan.</p>
+<p>The guide is written for readers who use Claude Code and want fewer wrong turns in larger tasks. You do not need to know plan mode beforehand.</p>
+<div class="tablewrap"><table class="plain">
+<tr><th>Guide</th><th></th></tr>
+<tr><td>Version</td><td>1, December 2026</td></tr>
+<tr><td>Describes</td><td>Plan mode as documented for Claude Code in December 2026.</td></tr>
+<tr><td>Companion guides</td><td><a href="mcp.html">MCP</a>, <a href="skills.html">Skills</a></td></tr>
+</table></div>
+
+<h1 id="terms">Terms</h1>
+<p class="lead">The chapter explains the terms that the guide uses.</p>
+<div class="tablewrap"><table>
+<caption>Terms in the guide.</caption>
+<tr><th>Term</th><th>Meaning</th></tr>
+<tr><td>Plan</td><td>A plan is Claude's written proposal for how a task is to be done, before anything is changed.</td></tr>
+<tr><td>Plan mode</td><td>Plan mode is the permission mode where Claude explores and writes a plan but does not edit your files.</td></tr>
+<tr><td>Permission mode</td><td>The permission mode decides what Claude may do without asking you.</td></tr>
+<tr><td>Auto mode</td><td>Auto mode is the permission mode where Claude works without asking and a classifier reviews each action.</td></tr>
+<tr><td>Context window</td><td>The context window is the text that Claude has in front of it during a session. Its size is limited.</td></tr>
+<tr><td>Subagent</td><td>A subagent is a separate Claude that does one task in its own context window and returns a summary.</td></tr>
+<tr><td>Specification</td><td>A specification is a document that describes what is to be built and how you know that it is done.</td></tr>
+</table></div>
+
+<h1 id="why">1 Why plan</h1>
+<p class="lead">The chapter describes what a plan gives you and when a plan is worth the time.</p>
+
+<h2 id="problem">1.1 The problem that a plan solves</h2>
+<p>Claude starts to write code as soon as you describe a task. Claude then has to guess everything you did not say. You find a wrong guess late, in code that is already written, and the work is done again.</p>
+<p>A plan moves the review to the front. Claude first reads the code and writes down what it intends to do. You read the plan and correct it. A change in a plan costs one sentence. A change in finished code costs the work.</p>
+<figure><img src="img/plan_without_with.svg" alt="Without a plan: request, code, wrong result, redo. With a plan: request, plan, approval, code"><figcaption>The same task without a plan and with a plan.</figcaption></figure>
+
+<h2 id="when">1.2 When to plan</h2>
+<p>A plan takes time, so use it where it pays. A rule of thumb helps: you can skip the plan if you can describe the change in one sentence.</p>
+<figure><img src="img/plan_when.svg" alt="If you can describe the change in one sentence, skip the plan; otherwise plan first"><figcaption>A rule of thumb for when to plan.</figcaption></figure>
+<div class="tablewrap"><table>
+<caption>Tasks where a plan helps and tasks where it does not.</caption>
+<tr><th>Task</th><th>Plan</th><th>Why</th></tr>
+<tr><td>Fix a typo in a message</td><td>No</td><td>The change is one line, and you see at once whether it is right.</td></tr>
+<tr><td>Add a log line to a function</td><td>No</td><td>The change is small and easy to undo.</td></tr>
+<tr><td>Add an export to a page</td><td>Yes</td><td>The change touches several files, and there is more than one way to build it.</td></tr>
+<tr><td>Change how login works</td><td>Yes</td><td>A mistake is costly, and the change reaches into code that you may not know.</td></tr>
+<tr><td>Work in a codebase that is new to you</td><td>Yes</td><td>Claude reads the code first, and the plan shows you how the code is built.</td></tr>
+</table></div>
+
+<h1 id="mode">2 Plan mode</h1>
+<p class="lead">The chapter describes what Claude does in plan mode, how plan mode relates to the other permission modes and how you switch to it.</p>
+
+<h2 id="does">2.1 What Claude does in plan mode</h2>
+<p>Plan mode tells Claude to research and propose changes without making them. Claude reads files, runs shell commands to explore and writes a plan. Claude does not edit your source files until you have approved the plan.</p>
+<figure><img src="img/plan_allowed.svg" alt="In plan mode Claude reads, runs commands to explore, asks questions and writes the plan; Claude does not edit source files"><figcaption>What Claude does and does not do in plan mode.</figcaption></figure>
+<p>Plan mode blocks edits. It does not block every shell command. A read-only command such as <code>ls</code> runs without a prompt. Other commands are reviewed by the classifier of auto mode, or Claude Code asks you first. Which of the two applies depends on your settings.</p>
+
+<h2 id="modes">2.2 The permission modes</h2>
+<p>Plan mode is one of the permission modes in Claude Code. You move between the modes with <code>Shift+Tab</code>. The current mode is shown below the prompt.</p>
+<figure><img src="img/plan_modes.svg" alt="Four permission modes: Manual, Accept edits, Plan and Auto; Shift+Tab moves to the next"><figcaption>The permission modes that Shift+Tab moves between.</figcaption></figure>
+<div class="tablewrap"><table>
+<caption>The permission modes.</caption>
+<tr><th>Mode</th><th>Value</th><th>What Claude may do</th></tr>
+<tr><td>Manual</td><td><code>default</code></td><td>Claude asks before each edit and each command that is not already allowed.</td></tr>
+<tr><td>Accept edits</td><td><code>acceptEdits</code></td><td>Claude edits files without asking. The VS Code extension calls the mode "Edit automatically".</td></tr>
+<tr><td>Plan</td><td><code>plan</code></td><td>Claude explores and writes a plan. Claude does not edit.</td></tr>
+<tr><td>Auto</td><td><code>auto</code></td><td>Claude works without asking. A classifier reviews each action and blocks the risky ones. Auto mode is not available in every session.</td></tr>
+</table></div>
+<p>Two more modes exist, <code>dontAsk</code> and <code>bypassPermissions</code>. They are not part of the normal cycle, and this guide does not describe them.</p>
+<p>A new session in the terminal starts in auto mode in recent versions of Claude Code, where auto mode is available. The first <code>Shift+Tab</code> then moves to Manual.</p>
+
+<h2 id="switch">2.3 Switch to plan mode</h2>
+<div class="tablewrap"><table>
+<caption>The ways to switch to plan mode.</caption>
+<tr><th>Where</th><th>How</th></tr>
+<tr><td>In a session</td><td>Press <code>Shift+Tab</code> until the line below the prompt shows <code>⏸ plan mode on</code>.</td></tr>
+<tr><td>For one task</td><td>Type <code>/plan</code> followed by the task, for example <code>/plan fix the auth bug</code>. Claude Code switches to plan mode and starts on the task.</td></tr>
+<tr><td>At start</td><td>Start Claude Code with <code>claude --permission-mode plan</code>.</td></tr>
+<tr><td>Always in a project</td><td>Set <code>defaultMode</code> in the file <code>.claude/settings.json</code> of the project.</td></tr>
+<tr><td>VS Code</td><td>Pick Plan in the mode indicator below the prompt box. Set <code>claudeCode.initialPermissionMode</code> to <code>plan</code> in the user settings to start there.</td></tr>
+<tr><td>Desktop and web</td><td>Pick Plan in the mode selector below the prompt box.</td></tr>
+</table></div>
+<p>The setting for a project looks like this:</p>
+<pre><code>{
+  "permissions": {
+    "defaultMode": "plan"
+  }
+}</code></pre>
+<p>Claude can also switch to plan mode by itself when a task calls for it. Claude then says so.</p>
+
+<h1 id="make">3 From task to plan</h1>
+<p class="lead">The chapter follows a task from the request to the finished plan and describes what a good plan contains.</p>
+
+<h2 id="steps">3.1 The steps</h2>
+<figure><img src="img/plan_flow.svg" alt="Six steps: switch to plan mode, describe the task, Claude explores, Claude presents the plan, you review, Claude writes the code"><figcaption>From the task to the code, through the plan.</figcaption></figure>
+<ol>
+  <li>You switch to plan mode.</li>
+  <li>You describe the task. Say what you want and why. Name the files or the page if you know them.</li>
+  <li>Claude explores. Claude reads the code that the task touches and asks you about what is unclear.</li>
+  <li>Claude presents the plan.</li>
+  <li>You review the plan. You approve it, or you say what to change. Claude then revises the plan and presents it again.</li>
+  <li>Claude writes the code when you have approved the plan.</li>
+</ol>
+
+<h2 id="questions">3.2 The questions</h2>
+<p>Claude asks when the task can be understood in more than one way. A question comes with a few answers to choose from. You pick one, or you write your own answer in the row "Other".</p>
+<p>Answer the questions with care. Each answer removes a guess from the plan.</p>
+
+<h2 id="anatomy">3.3 The plan</h2>
+<p>A plan is a short document. Its form varies with the task, but a good plan answers three questions: why, what and how to check.</p>
+<figure><img src="img/plan_anatomy.svg" alt="An example plan with the parts Context, Changes and Verification"><figcaption>An example of a plan and its three parts.</figcaption></figure>
+
+<h2 id="review">3.4 Review the plan</h2>
+<p>Read the plan as you would read a proposal from a colleague. Look for these things:</p>
+<ul>
+  <li>The plan solves the right problem. The context part shows how Claude understood the task.</li>
+  <li>The plan names the right files. A file that you did not expect is a sign of a misunderstanding or of something you did not know.</li>
+  <li>The plan stays inside the task. Ask Claude to remove changes that you did not ask for.</li>
+  <li>The plan reuses what exists. Tell Claude if a function or a component already does part of the work.</li>
+  <li>The plan says how the work is checked. A plan without a check ends with "it should work".</li>
+</ul>
+
+<h1 id="approve">4 Approve the plan</h1>
+<p class="lead">The chapter describes the choices that Claude Code gives you when the plan is ready.</p>
+<p>Claude presents the plan and asks how to proceed. Your answer also decides which permission mode the session continues in.</p>
+<figure><img src="img/plan_approve.svg" alt="Three choices: yes and use auto mode, yes and manually approve edits, no keep planning"><figcaption>The choices when the plan is ready.</figcaption></figure>
+<div class="tablewrap"><table class="wrapfirst">
+<caption>The choices when the plan is ready.</caption>
+<tr><th>Choice</th><th>What happens</th></tr>
+<tr><td>Yes, and use auto mode</td><td>Claude leaves plan mode and carries out the plan without asking. The choice reads "Yes, auto-accept edits" in a session where auto mode is not available.</td></tr>
+<tr><td>Yes, manually approve edits</td><td>Claude leaves plan mode and carries out the plan. Claude Code shows you each edit before it is made.</td></tr>
+<tr><td>No, keep planning</td><td>Claude stays in plan mode. You say what to change, and Claude revises the plan.</td></tr>
+</table></div>
+<div class="tablewrap"><table>
+<caption>Keys at the approval prompt.</caption>
+<tr><th>Key</th><th>What it does</th></tr>
+<tr><td><code>Ctrl+G</code></td><td>The key opens the plan in your text editor. You change the plan yourself before Claude proceeds.</td></tr>
+<tr><td><code>Shift+Tab</code></td><td>The key approves the plan.</td></tr>
+<tr><td><code>Esc</code></td><td>The key closes the prompt without approving.</td></tr>
+</table></div>
+<p>The setting <code>showClearContextOnPlanAccept</code> adds one more choice. Claude then clears the context window and carries out the plan from the plan alone. The choice suits a plan that took much exploring, because the code is then written with a clean context window.</p>
+
+<h1 id="stored">5 Where the plan is stored</h1>
+<p class="lead">The chapter describes where Claude Code keeps the plan.</p>
+<p>Claude Code saves each plan as a file in the folder <code>~/.claude/plans</code>. The setting <code>plansDirectory</code> moves the plans into the project, so that they can be committed with the code:</p>
+<pre><code>{
+  "plansDirectory": "./plans"
+}</code></pre>
+<p>The path is relative to the project root and has to stay inside the project.</p>
+<p>The plan is a file, so it survives when Claude Code compacts a long session. Claude Code reads the plan from the file again after the compaction, and Claude keeps following it.</p>
+
+<h1 id="larger">6 Larger tasks</h1>
+<p class="lead">The chapter describes ways of working for tasks that are too large for one plan in one session.</p>
+
+<h2 id="spec">6.1 Interview and specification</h2>
+<p>You can let Claude interview you before a large task. You ask Claude to put questions to you until it could write the specification, and to write it to a file:</p>
+<pre><code>Interview me until you could write the spec, then write it to SPEC.md.</code></pre>
+<p>You then start a fresh session and ask Claude to build from the file. The new session has an empty context window, and the specification holds everything that was decided.</p>
+<figure><img src="img/plan_spec.svg" alt="Three steps: interview, SPEC.md, fresh session"><figcaption>From interview to specification to a fresh session.</figcaption></figure>
+
+<h2 id="check">6.2 A check to run</h2>
+<p>Give Claude a way to check its own work: a test, a command or the specification. Claude then runs the check and corrects the code until the check passes. You get a result that has been checked, not a result that looks right.</p>
+
+<h2 id="subagents">6.3 Subagents that explore</h2>
+<p>Exploring fills the context window with file contents. Claude Code therefore has built-in subagents that explore in their own context windows and return a summary.</p>
+<div class="tablewrap"><table>
+<caption>The built-in subagents that plan mode uses.</caption>
+<tr><th>Subagent</th><th>What it does</th></tr>
+<tr><td>Explore</td><td>The subagent searches and analyzes the codebase. It is fast and can only read.</td></tr>
+<tr><td>Plan</td><td>The subagent gathers context during plan mode before Claude presents the plan. It can only read.</td></tr>
+</table></div>
+<p>A subagent stays in plan mode when the main session is in plan mode.</p>
+
+<h2 id="model">6.4 One model to plan, another to write</h2>
+<p>The model alias <code>opusplan</code> uses Opus in plan mode and switches to Sonnet when the plan is carried out. The stronger model does the reasoning, and the faster model writes the code. You choose the alias with <code>/model opusplan</code>.</p>
+
+<h1 id="others">7 Plan, skills and MCP</h1>
+<p class="lead">The chapter describes how planning relates to skills and MCP.</p>
+<p>A plan is made for one task and is used once. A skill and an MCP server stay and are used in every task where they fit. The three work together in plan mode.</p>
+<div class="tablewrap"><table>
+<caption>Plan, skill and MCP server compared.</caption>
+<tr><th></th><th>What it gives</th><th>How long it lives</th><th>In plan mode</th></tr>
+<tr><td>Plan</td><td>The plan describes how one task is to be done.</td><td>The plan lives for one task.</td><td>Claude writes the plan, and you approve it.</td></tr>
+<tr><td>Skill</td><td>The skill describes how one kind of work is done.</td><td>The skill stays until you remove it.</td><td>Claude reads the skill and plans the way the skill says.</td></tr>
+<tr><td>MCP server</td><td>The server gives access to a system outside Claude.</td><td>The server stays until you remove it.</td><td>Claude can read the issue that the task comes from.</td></tr>
+</table></div>
+<p>The guides <a href="skills.html">Skills</a> and <a href="mcp.html">MCP</a> describe the other two.</p>
+
+<h1 id="more">Read more</h1>
+<ul>
+  <li><a href="https://code.claude.com/docs/en/permission-modes">Permission modes</a> – plan mode, the other modes and the approval of a plan.</li>
+  <li><a href="https://code.claude.com/docs/en/common-workflows">Common workflows</a> – "Plan before editing".</li>
+  <li><a href="https://code.claude.com/docs/en/best-practices">Best practices</a> – the interview, the specification and the check to run.</li>
+  <li><a href="https://code.claude.com/docs/en/sub-agents">Subagents</a> – the built-in subagents Explore and Plan.</li>
+  <li><a href="https://code.claude.com/docs/en/model-config">Model configuration</a> – the alias <code>opusplan</code>.</li>
+</ul>
+
+<footer>Claude Fundamentals · Plan · Version 1, December 2026 · Carlboms Data</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="480" viewBox="0 0 1840 480" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="480" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<rect x="40" y="50" width="380" height="300" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="230" y="122" font-size="40" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Manual</text>
+<text x="230" y="168" font-size="26" fill="#2563eb" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">default</text>
+<text x="230" y="232" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">Claude asks before</text>
+<text x="230" y="268" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">each edit and command.</text>
+<path d="M424,200 L496,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="500" y="50" width="380" height="300" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="690" y="122" font-size="40" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Accept edits</text>
+<text x="690" y="168" font-size="26" fill="#2563eb" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">acceptEdits</text>
+<text x="690" y="232" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">Claude edits files</text>
+<text x="690" y="268" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">without asking.</text>
+<path d="M884,200 L956,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="960" y="50" width="380" height="300" rx="8" fill="#ebebed" stroke="#111111" stroke-width="4"/>
+<text x="1150" y="122" font-size="40" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Plan</text>
+<text x="1150" y="168" font-size="26" fill="#2563eb" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">plan</text>
+<text x="1150" y="232" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">Claude explores and</text>
+<text x="1150" y="268" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">writes a plan.</text>
+<text x="1150" y="304" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">Claude does not edit.</text>
+<path d="M1344,200 L1416,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="1420" y="50" width="380" height="300" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1610" y="122" font-size="40" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Auto</text>
+<text x="1610" y="168" font-size="26" fill="#2563eb" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">auto</text>
+<text x="1610" y="232" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">Claude works without</text>
+<text x="1610" y="268" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">asking. A classifier</text>
+<text x="1610" y="304" font-size="27" fill="#666666" text-anchor="middle" xml:space="preserve">reviews each action.</text>
+<path d="M1610,350 L1610,420 L230,420 L230,352" stroke="#2563eb" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>
+<rect x="685.36" y="404" width="469.28000000000003" height="38" fill="#ffffff"/>
+<text x="920" y="430" font-size="26" fill="#2563eb" text-anchor="middle" xml:space="preserve">Shift+Tab moves to the next mode</text></svg>

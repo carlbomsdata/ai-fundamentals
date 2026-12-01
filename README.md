@@ -8,6 +8,7 @@ Illustrated guides to the building blocks of Claude. Each guide describes one bu
 |---|---|
 | [MCP](https://carlbomsdata.github.io/claude-fundamentals/mcp.html) | The Model Context Protocol gives Claude access to systems outside Claude: files, databases and services. |
 | [Skills](https://carlbomsdata.github.io/claude-fundamentals/skills.html) | A skill teaches Claude how a certain kind of work is done: instructions, scripts and templates in a folder. |
+| [Plan](https://carlbomsdata.github.io/claude-fundamentals/plan.html) | In plan mode Claude explores and writes a plan. You approve the plan before any code is written. |
 
 ![A skill gives Claude instructions; an MCP server gives Claude tools and data](img/compare.svg)
 
@@ -18,6 +19,7 @@ Illustrated guides to the building blocks of Claude. Each guide describes one bu
 | `index.html` | The start page. |
 | `mcp.html` | The guide to MCP. |
 | `skills.html` | The guide to skills. |
+| `plan.html` | The guide to plan mode. |
 | `style.css` | The style sheet shared by all pages. |
 | `img/` | The figures as SVG. They are generated; do not edit them by hand. |
 | `tools/figures.js` | The script that draws the figures. |
