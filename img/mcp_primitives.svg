@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="580" viewBox="0 0 1840 580" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="580" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<rect x="40" y="40" width="540" height="500" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="310" y="118" font-size="46" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Tools</text>
-<path d="M210,146 L410,146" stroke="#E8710A" stroke-width="4" fill="none"/>
-<text x="310" y="204" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Chosen by</text>
-<text x="310" y="250" font-size="36" font-weight="bold" fill="#E8710A" text-anchor="middle" xml:space="preserve">the model</text>
-<text x="310" y="322" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Functions that Claude calls</text>
-<text x="310" y="360" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">to do something or</text>
-<text x="310" y="398" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">to fetch something.</text>
-<text x="310" y="458" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Examples: query the database,</text>
-<text x="310" y="496" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">create an issue.</text>
-<rect x="650" y="40" width="540" height="500" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="920" y="118" font-size="46" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Resources</text>
-<path d="M820,146 L1020,146" stroke="#E8710A" stroke-width="4" fill="none"/>
-<text x="920" y="204" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Chosen by</text>
-<text x="920" y="250" font-size="36" font-weight="bold" fill="#E8710A" text-anchor="middle" xml:space="preserve">the application</text>
-<text x="920" y="322" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Data that the application</text>
-<text x="920" y="360" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">adds to the conversation,</text>
-<text x="920" y="398" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">such as files and documents.</text>
-<text x="920" y="458" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Examples: a log file,</text>
-<text x="920" y="496" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">a database schema.</text>
-<rect x="1260" y="40" width="540" height="500" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1530" y="118" font-size="46" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Prompts</text>
-<path d="M1430,146 L1630,146" stroke="#E8710A" stroke-width="4" fill="none"/>
-<text x="1530" y="204" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Chosen by</text>
-<text x="1530" y="250" font-size="36" font-weight="bold" fill="#E8710A" text-anchor="middle" xml:space="preserve">the user</text>
-<text x="1530" y="322" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Ready-made templates</text>
-<text x="1530" y="360" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">that the user starts,</text>
-<text x="1530" y="398" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">often as a command.</text>
-<text x="1530" y="458" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Example: the template</text>
-<text x="1530" y="496" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">"review this code".</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="580" viewBox="0 0 1840 580" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="580" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<rect x="40" y="40" width="540" height="500" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="310" y="118" font-size="46" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Tools</text>
+<path d="M210,146 L410,146" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="310" y="204" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Chosen by</text>
+<text x="310" y="250" font-size="36" font-weight="bold" fill="#2563eb" text-anchor="middle" xml:space="preserve">the model</text>
+<text x="310" y="322" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">Functions that Claude calls</text>
+<text x="310" y="360" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">to do something or</text>
+<text x="310" y="398" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">to fetch something.</text>
+<text x="310" y="458" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Examples: query the database,</text>
+<text x="310" y="496" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">create an issue.</text>
+<rect x="650" y="40" width="540" height="500" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="920" y="118" font-size="46" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Resources</text>
+<path d="M820,146 L1020,146" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="920" y="204" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Chosen by</text>
+<text x="920" y="250" font-size="36" font-weight="bold" fill="#2563eb" text-anchor="middle" xml:space="preserve">the application</text>
+<text x="920" y="322" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">Data that the application</text>
+<text x="920" y="360" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">adds to the conversation,</text>
+<text x="920" y="398" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">such as files and documents.</text>
+<text x="920" y="458" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Examples: a log file,</text>
+<text x="920" y="496" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">a database schema.</text>
+<rect x="1260" y="40" width="540" height="500" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1530" y="118" font-size="46" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Prompts</text>
+<path d="M1430,146 L1630,146" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="1530" y="204" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Chosen by</text>
+<text x="1530" y="250" font-size="36" font-weight="bold" fill="#2563eb" text-anchor="middle" xml:space="preserve">the user</text>
+<text x="1530" y="322" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">Ready-made templates</text>
+<text x="1530" y="360" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">that the user starts,</text>
+<text x="1530" y="398" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">often as a command.</text>
+<text x="1530" y="458" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Example: the template</text>
+<text x="1530" y="496" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">"review this code".</text></svg>

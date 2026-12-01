@@ -1,40 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="640" viewBox="0 0 1840 640" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="640" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<rect x="40" y="60" width="700" height="520" rx="8" fill="#F4F4F4" stroke="#1E1E1E" stroke-width="3"/>
-<text x="70" y="108" font-size="30" font-weight="bold" fill="#1E1E1E" xml:space="preserve">Host: Claude Code or the Claude app</text>
-<path d="M330,340 L440,200" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<path d="M330,340 L440,340" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<path d="M330,340 L440,480" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<rect x="80" y="270" width="250" height="140" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="205" y="332" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude</text>
-<text x="205" y="374" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">the model</text>
-<rect x="440" y="150" width="260" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="570" y="211" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP client</text>
-<path d="M700,200 L900,200" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
-<text x="800" y="182" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">stdio</text>
-<rect x="900" y="150" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1050" y="192" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<text x="1050" y="234" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">for files</text>
-<path d="M1200,200 L1380,200" stroke="#4A4A4A" stroke-width="4" fill="none" marker-end="url(#eg)" marker-start="url(#sg)"/>
-<rect x="1380" y="150" width="420" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="1590" y="211" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Files on your computer</text>
-<rect x="440" y="290" width="260" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="570" y="351" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP client</text>
-<path d="M700,340 L900,340" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
-<text x="800" y="322" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">stdio</text>
-<rect x="900" y="290" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1050" y="332" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<text x="1050" y="374" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">for the database</text>
-<path d="M1200,340 L1380,340" stroke="#4A4A4A" stroke-width="4" fill="none" marker-end="url(#eg)" marker-start="url(#sg)"/>
-<rect x="1380" y="290" width="420" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="1590" y="351" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">The database</text>
-<rect x="440" y="430" width="260" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="570" y="491" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP client</text>
-<path d="M700,480 L900,480" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
-<text x="800" y="462" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">HTTP</text>
-<rect x="900" y="430" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1050" y="472" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<text x="1050" y="514" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">for GitHub</text>
-<path d="M1200,480 L1380,480" stroke="#4A4A4A" stroke-width="4" fill="none" marker-end="url(#eg)" marker-start="url(#sg)"/>
-<rect x="1380" y="430" width="420" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="1590" y="491" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">GitHub on the internet</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="640" viewBox="0 0 1840 640" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="640" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<rect x="40" y="60" width="700" height="520" rx="8" fill="#f4f4f5" stroke="#111111" stroke-width="3"/>
+<text x="70" y="108" font-size="30" font-weight="bold" fill="#111111" xml:space="preserve">Host: Claude Code or the Claude app</text>
+<path d="M330,340 L440,200" stroke="#111111" stroke-width="4" fill="none"/>
+<path d="M330,340 L440,340" stroke="#111111" stroke-width="4" fill="none"/>
+<path d="M330,340 L440,480" stroke="#111111" stroke-width="4" fill="none"/>
+<rect x="80" y="270" width="250" height="140" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="205" y="332" font-size="36" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude</text>
+<text x="205" y="374" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">the model</text>
+<rect x="440" y="150" width="260" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="570" y="211" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP client</text>
+<path d="M700,200 L900,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
+<text x="800" y="182" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">stdio</text>
+<rect x="900" y="150" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1050" y="192" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<text x="1050" y="234" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">for files</text>
+<path d="M1200,200 L1380,200" stroke="#666666" stroke-width="4" fill="none" marker-end="url(#eg)" marker-start="url(#sg)"/>
+<rect x="1380" y="150" width="420" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="1590" y="211" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Files on your computer</text>
+<rect x="440" y="290" width="260" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="570" y="351" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP client</text>
+<path d="M700,340 L900,340" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
+<text x="800" y="322" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">stdio</text>
+<rect x="900" y="290" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1050" y="332" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<text x="1050" y="374" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">for the database</text>
+<path d="M1200,340 L1380,340" stroke="#666666" stroke-width="4" fill="none" marker-end="url(#eg)" marker-start="url(#sg)"/>
+<rect x="1380" y="290" width="420" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="1590" y="351" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">The database</text>
+<rect x="440" y="430" width="260" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="570" y="491" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP client</text>
+<path d="M700,480 L900,480" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
+<text x="800" y="462" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">HTTP</text>
+<rect x="900" y="430" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1050" y="472" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<text x="1050" y="514" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">for GitHub</text>
+<path d="M1200,480 L1380,480" stroke="#666666" stroke-width="4" fill="none" marker-end="url(#eg)" marker-start="url(#sg)"/>
+<rect x="1380" y="430" width="420" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="1590" y="491" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">GitHub on the internet</text></svg>

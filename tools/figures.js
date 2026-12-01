@@ -1,13 +1,17 @@
 // Draws the figures for the MCP and Skills pages: img/<name>.svg
 // node tools/figures.js            (add --png <dir> to also write PNG copies for review; needs rsvg-convert)
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
-const O = '#E8710A', D = '#1E1E1E', G = '#4A4A4A', L = '#D9D9D9', LG = '#F4F4F4', TINT = '#FDEBDA', WH = '#FFFFFF';
-const MONO = 'Menlo, Consolas, Courier New, monospace';
+// The palette of the web apps (dbc-matrix-viewer): ink, muted, hairline, panel, and blue for emphasis.
+const O = '#111111', D = '#111111', G = '#666666', L = '#e2e2e2', LG = '#f4f4f5', TINT = '#ebebed', WH = '#ffffff', B = '#2563eb';
+// The figures are shown with <img>, so they carry their own dark palette: each colour above is swapped by attribute.
+const DARK = { [D]: '#f2f2f2', [WH]: '#0d0d0d', [G]: '#9a9a9a', [L]: '#2a2a2a', [LG]: '#161616', [TINT]: '#1f1f1f', [B]: '#6ea8fe' };
+const DARKCSS = '@media (prefers-color-scheme: dark){' + Object.keys(DARK).map(k => `[fill="${k}"]{fill:${DARK[k]}}[stroke="${k}"]{stroke:${DARK[k]}}`).join('') + '}';
+const SANS = 'system-ui, -apple-system, Segoe UI, Roboto, sans-serif', MONO = 'ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const mk = (id, c, rev) => `<marker id="${id}" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="${rev ? 2 : 22}" refY="10" orient="auto"><path d="${rev ? 'M24,0 L0,10 L24,20 z' : 'M0,0 L24,10 L0,20 z'}" fill="${c}"/></marker>`;
-const COL = { d: D, o: O, g: G, w: WH };
-const svg = (w, h, body, bg = WH) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="Arial, Helvetica, sans-serif">
-<rect width="${w}" height="${h}" fill="${bg}"/><defs>${Object.keys(COL).map(k => mk('e' + k, COL[k]) + mk('s' + k, COL[k], true)).join('')}</defs>
+const COL = { d: D, o: B, g: G, w: WH };
+const svg = (w, h, body, bg = WH) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" font-family="${SANS}">
+<style>${DARKCSS}</style><rect width="${w}" height="${h}" fill="${bg}"/><defs>${Object.keys(COL).map(k => mk('e' + k, COL[k]) + mk('s' + k, COL[k], true)).join('')}</defs>
 ${body.flat(9).join('\n')}</svg>`;
 // text: s size, b bold, c colour, a anchor (m middle, e end), m monospace
 const t = (x, y, s, o = {}) => `<text x="${x}" y="${y}" font-size="${o.s || 28}"${o.b ? ' font-weight="bold"' : ''} fill="${o.c || D}"${o.a ? ` text-anchor="${o.a === 'm' ? 'middle' : 'end'}"` : ''}${o.m ? ` font-family="${MONO}"` : ''} xml:space="preserve">${esc(s)}</text>`;
@@ -50,7 +54,7 @@ F.mcp_primitives = () => { const b = [], C = [
     ['Prompts', 'the user', ['Ready-made templates', 'that the user starts,', 'often as a command.'], ['Example: the template', '"review this code".']]];
   C.forEach((c, i) => { const x = 40 + i * 610, m = x + 270;
     b.push(box(x, 40, 540, 500), t(m, 118, c[0], { s: 46, b: 1, a: 'm' }), ln(x + 170, 146, x + 370, 146, { k: 'o', end: false }),
-      t(m, 204, 'Chosen by', { c: G, a: 'm' }), t(m, 250, c[1], { s: 36, b: 1, c: O, a: 'm' }), tl(m, 322, c[2], { a: 'm' }), tl(m, 458, c[3], { a: 'm', c: G })); });
+      t(m, 204, 'Chosen by', { c: G, a: 'm' }), t(m, 250, c[1], { s: 36, b: 1, c: B, a: 'm' }), tl(m, 322, c[2], { a: 'm' }), tl(m, 458, c[3], { a: 'm', c: G })); });
   return svg(1840, 580, b); };
 
 // sequence diagram: lanes (x), heads [title, sub], msgs [from, to, text, orange, dashed, mono], ys (y per message)
@@ -86,7 +90,7 @@ F.mcp_scope = () => { const b = [], C = [
     ['Project', '--scope project', ['Everyone who works', 'in the project.'], '.mcp.json in the project root', 0],
     ['User', '--scope user', ['Only you,', 'in all your projects.'], '~/.claude.json', 1]];
   C.forEach((c, i) => { const x = 40 + i * 610, m = x + 270;
-    b.push(box(x, 40, 540, 400), t(m, 116, c[0], { s: 44, b: 1, a: 'm' }), t(m, 170, c[1], { m: 1, s: 28, c: O, a: 'm' }), tl(m, 246, c[2], { a: 'm', s: 30 }),
+    b.push(box(x, 40, 540, 400), t(m, 116, c[0], { s: 44, b: 1, a: 'm' }), t(m, 170, c[1], { m: 1, s: 28, c: B, a: 'm' }), tl(m, 246, c[2], { a: 'm', s: 30 }),
       t(m, 362, 'Stored in', { c: G, a: 'm', s: 26 }), t(m, 402, c[3], { m: c[4], s: 28, a: 'm' })); });
   return svg(1840, 480, b); };
 
@@ -102,7 +106,7 @@ F.mcp_security = () => { const b = [];
 F.mcp_cover = () => { const b = [], ys = [130, 315, 500], s = ['Files', 'Databases', 'Services'];
   ys.forEach((y, i) => b.push(ln(1040, 365, 1330, y + 50, { k: 'w', end: false, sw: 5 }), card(1330, y, 380, 100, s[i], [], { c: WH, f: D, tc: WH, ts: 38 })));
   b.push(ln(520, 365, 800, 365, { k: 'w', end: false, sw: 5 }), card(130, 275, 390, 180, 'Claude', [], { c: WH, f: D, tc: WH, ts: 50 }),
-    `<circle cx="920" cy="365" r="130" fill="${O}"/>`, t(920, 385, 'MCP', { s: 60, b: 1, c: WH, a: 'm' }));
+    `<circle cx="920" cy="365" r="130" fill="${WH}"/>`, t(920, 385, 'MCP', { s: 60, b: 1, c: D, a: 'm' }));
   return svg(1840, 730, b, D); };
 
 // ------------------------------------------------------------------------------------------------ Skills
@@ -142,7 +146,7 @@ F.skill_locations = () => { const b = [], C = [
     ['Personal', '~/.claude/skills/', ['Applies to you,', 'in all projects.']], ['Project', '.claude/skills/', ['Applies to everyone who', 'works in the project.']],
     ['Plugin', 'skills/ in the plugin', ['Applies to everyone who', 'has installed the plugin.']], ['Organization', 'managed settings', ['Applies to all users', 'in the organization.']]];
   C.forEach((c, i) => { const x = 40 + i * 450, m = x + 205;
-    b.push(box(x, 40, 410, 340), t(m, 116, c[0], { s: 42, b: 1, a: 'm' }), ln(x + 125, 144, x + 285, 144, { k: 'o', end: false }), t(m, 204, c[1], { m: i < 2, s: 27, c: O, a: 'm', b: 1 }), tl(m, 276, c[2], { a: 'm', s: 28, c: G })); });
+    b.push(box(x, 40, 410, 340), t(m, 116, c[0], { s: 42, b: 1, a: 'm' }), ln(x + 125, 144, x + 285, 144, { k: 'o', end: false }), t(m, 204, c[1], { m: i < 2, s: 27, c: B, a: 'm', b: 1 }), tl(m, 276, c[2], { a: 'm', s: 28, c: G })); });
   return svg(1840, 420, b); };
 
 F.compare = () => { const b = [];
@@ -169,8 +173,8 @@ F.skill_loop = () => { const b = [];
   return svg(1840, 620, b); };
 
 F.skill_cover = () => { const b = [], n = ['references/', 'scripts/', 'SKILL.md'];
-  n.forEach((s, i) => { const x = 250 + i * 70, y = 150 + i * 90; b.push(box(x, y, 520, 250, { c: i === 2 ? O : WH, f: i === 2 ? O : D, sw: 5 }), t(x + 36, y + 62, s, { m: 1, s: 38, b: 1, c: WH })); });
-  [0, 1, 2].forEach(i => b.push(ln(430, 450 + i * 34, 430 + [300, 240, 180][i], 450 + i * 34, { k: 'w', sw: 6, end: false })));
+  n.forEach((s, i) => { const x = 250 + i * 70, y = 150 + i * 90; b.push(box(x, y, 520, 250, { c: WH, f: i === 2 ? WH : D, sw: 5 }), t(x + 36, y + 62, s, { m: 1, s: 38, b: 1, c: i === 2 ? D : WH })); });
+  [0, 1, 2].forEach(i => b.push(ln(430, 450 + i * 34, 430 + [300, 240, 180][i], 450 + i * 34, { k: 'd', sw: 6, end: false })));
   b.push(ln(960, 365, 1230, 365, { k: 'w', sw: 5 }), card(1240, 275, 390, 180, 'Claude', [], { c: WH, f: D, tc: WH, ts: 50 }));
   return svg(1840, 730, b, D); };
 

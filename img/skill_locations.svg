@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="420" viewBox="0 0 1840 420" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="420" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<rect x="40" y="40" width="410" height="340" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="245" y="116" font-size="42" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Personal</text>
-<path d="M165,144 L325,144" stroke="#E8710A" stroke-width="4" fill="none"/>
-<text x="245" y="204" font-size="27" font-weight="bold" fill="#E8710A" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">~/.claude/skills/</text>
-<text x="245" y="276" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Applies to you,</text>
-<text x="245" y="314" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">in all projects.</text>
-<rect x="490" y="40" width="410" height="340" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="695" y="116" font-size="42" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Project</text>
-<path d="M615,144 L775,144" stroke="#E8710A" stroke-width="4" fill="none"/>
-<text x="695" y="204" font-size="27" font-weight="bold" fill="#E8710A" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">.claude/skills/</text>
-<text x="695" y="276" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Applies to everyone who</text>
-<text x="695" y="314" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">works in the project.</text>
-<rect x="940" y="40" width="410" height="340" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1145" y="116" font-size="42" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Plugin</text>
-<path d="M1065,144 L1225,144" stroke="#E8710A" stroke-width="4" fill="none"/>
-<text x="1145" y="204" font-size="27" font-weight="bold" fill="#E8710A" text-anchor="middle" xml:space="preserve">skills/ in the plugin</text>
-<text x="1145" y="276" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Applies to everyone who</text>
-<text x="1145" y="314" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">has installed the plugin.</text>
-<rect x="1390" y="40" width="410" height="340" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1595" y="116" font-size="42" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Organization</text>
-<path d="M1515,144 L1675,144" stroke="#E8710A" stroke-width="4" fill="none"/>
-<text x="1595" y="204" font-size="27" font-weight="bold" fill="#E8710A" text-anchor="middle" xml:space="preserve">managed settings</text>
-<text x="1595" y="276" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Applies to all users</text>
-<text x="1595" y="314" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">in the organization.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="420" viewBox="0 0 1840 420" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="420" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<rect x="40" y="40" width="410" height="340" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="245" y="116" font-size="42" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Personal</text>
+<path d="M165,144 L325,144" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="245" y="204" font-size="27" font-weight="bold" fill="#2563eb" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">~/.claude/skills/</text>
+<text x="245" y="276" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Applies to you,</text>
+<text x="245" y="314" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">in all projects.</text>
+<rect x="490" y="40" width="410" height="340" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="695" y="116" font-size="42" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Project</text>
+<path d="M615,144 L775,144" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="695" y="204" font-size="27" font-weight="bold" fill="#2563eb" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">.claude/skills/</text>
+<text x="695" y="276" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Applies to everyone who</text>
+<text x="695" y="314" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">works in the project.</text>
+<rect x="940" y="40" width="410" height="340" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1145" y="116" font-size="42" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Plugin</text>
+<path d="M1065,144 L1225,144" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="1145" y="204" font-size="27" font-weight="bold" fill="#2563eb" text-anchor="middle" xml:space="preserve">skills/ in the plugin</text>
+<text x="1145" y="276" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Applies to everyone who</text>
+<text x="1145" y="314" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">has installed the plugin.</text>
+<rect x="1390" y="40" width="410" height="340" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1595" y="116" font-size="42" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Organization</text>
+<path d="M1515,144 L1675,144" stroke="#2563eb" stroke-width="4" fill="none"/>
+<text x="1595" y="204" font-size="27" font-weight="bold" fill="#2563eb" text-anchor="middle" xml:space="preserve">managed settings</text>
+<text x="1595" y="276" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Applies to all users</text>
+<text x="1595" y="314" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">in the organization.</text></svg>

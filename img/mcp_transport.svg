@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="520" viewBox="0 0 1840 520" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="520" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<text x="460" y="62" font-size="38" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Local server (stdio)</text>
-<rect x="40" y="100" width="840" height="380" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3" stroke-dasharray="14 9"/>
-<text x="70" y="146" font-size="28" fill="#4A4A4A" xml:space="preserve">Your computer</text>
-<rect x="90" y="220" width="300" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="240" y="302" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">The host</text>
-<text x="240" y="344" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Claude Code</text>
-<rect x="530" y="220" width="300" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="680" y="283" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<text x="680" y="325" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">a program that</text>
-<text x="680" y="363" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">the host starts</text>
-<path d="M390,275 L530,275" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<text x="460" y="255" font-size="26" fill="#4A4A4A" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">stdin</text>
-<path d="M530,345 L390,345" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<text x="460" y="382" font-size="26" fill="#4A4A4A" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">stdout</text>
-<text x="1380" y="62" font-size="38" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Remote server (Streamable HTTP)</text>
-<rect x="960" y="100" width="370" height="380" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3" stroke-dasharray="14 9"/>
-<text x="990" y="146" font-size="28" fill="#4A4A4A" xml:space="preserve">Your computer</text>
-<rect x="990" y="220" width="310" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1145" y="283" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">The host</text>
-<text x="1145" y="325" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Claude Code or</text>
-<text x="1145" y="363" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">the Claude app</text>
-<rect x="1480" y="100" width="320" height="380" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3" stroke-dasharray="14 9"/>
-<text x="1510" y="146" font-size="28" fill="#4A4A4A" xml:space="preserve">The internet</text>
-<rect x="1505" y="220" width="270" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1640" y="302" font-size="36" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<text x="1640" y="344" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">run by a service</text>
-<path d="M1300,310 L1505,310" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
-<rect x="1359.9" y="264" width="90.2" height="38" fill="#FFFFFF"/>
-<text x="1405" y="290" font-size="26" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">HTTPS</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="520" viewBox="0 0 1840 520" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="520" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<text x="460" y="62" font-size="38" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Local server (stdio)</text>
+<rect x="40" y="100" width="840" height="380" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="70" y="146" font-size="28" fill="#666666" xml:space="preserve">Your computer</text>
+<rect x="90" y="220" width="300" height="180" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="240" y="302" font-size="36" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">The host</text>
+<text x="240" y="344" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Claude Code</text>
+<rect x="530" y="220" width="300" height="180" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="680" y="283" font-size="36" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<text x="680" y="325" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">a program that</text>
+<text x="680" y="363" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">the host starts</text>
+<path d="M390,275 L530,275" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<text x="460" y="255" font-size="26" fill="#666666" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">stdin</text>
+<path d="M530,345 L390,345" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<text x="460" y="382" font-size="26" fill="#666666" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">stdout</text>
+<text x="1380" y="62" font-size="38" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Remote server (Streamable HTTP)</text>
+<rect x="960" y="100" width="370" height="380" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="990" y="146" font-size="28" fill="#666666" xml:space="preserve">Your computer</text>
+<rect x="990" y="220" width="310" height="180" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1145" y="283" font-size="36" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">The host</text>
+<text x="1145" y="325" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Claude Code or</text>
+<text x="1145" y="363" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">the Claude app</text>
+<rect x="1480" y="100" width="320" height="380" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3" stroke-dasharray="14 9"/>
+<text x="1510" y="146" font-size="28" fill="#666666" xml:space="preserve">The internet</text>
+<rect x="1505" y="220" width="270" height="180" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1640" y="302" font-size="36" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<text x="1640" y="344" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">run by a service</text>
+<path d="M1300,310 L1505,310" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
+<rect x="1359.9" y="264" width="90.2" height="38" fill="#ffffff"/>
+<text x="1405" y="290" font-size="26" fill="#666666" text-anchor="middle" xml:space="preserve">HTTPS</text></svg>

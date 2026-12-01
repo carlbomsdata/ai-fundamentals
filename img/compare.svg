@@ -1,20 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="460" viewBox="0 0 1840 460" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="460" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<rect x="100" y="110" width="440" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="320" y="192" font-size="42" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Skill</text>
-<text x="320" y="234" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">knowledge: how we do it</text>
-<rect x="760" y="110" width="320" height="180" rx="8" fill="#E8710A" stroke="#E8710A" stroke-width="4"/>
-<text x="920" y="211" font-size="42" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Claude</text>
-<rect x="1300" y="110" width="440" height="180" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1520" y="192" font-size="42" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<text x="1520" y="234" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">access: tools and data</text>
-<path d="M540,200 L760,200" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<text x="650" y="178" font-size="26" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">instructions</text>
-<path d="M1080,200 L1300,200" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
-<text x="1190" y="178" font-size="26" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">calls and results</text>
-<text x="320" y="366" font-size="30" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">A skill describes how</text>
-<text x="320" y="407" font-size="30" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">the work is done.</text>
-<text x="1520" y="366" font-size="30" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">An MCP server gives access</text>
-<text x="1520" y="407" font-size="30" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">to systems outside Claude.</text>
-<text x="920" y="366" font-size="30" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Claude uses both</text>
-<text x="920" y="407" font-size="30" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">in the same task.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="460" viewBox="0 0 1840 460" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="460" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<rect x="100" y="110" width="440" height="180" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="320" y="192" font-size="42" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Skill</text>
+<text x="320" y="234" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">knowledge: how we do it</text>
+<rect x="760" y="110" width="320" height="180" rx="8" fill="#111111" stroke="#111111" stroke-width="4"/>
+<text x="920" y="211" font-size="42" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">Claude</text>
+<rect x="1300" y="110" width="440" height="180" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1520" y="192" font-size="42" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<text x="1520" y="234" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">access: tools and data</text>
+<path d="M540,200 L760,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<text x="650" y="178" font-size="26" fill="#666666" text-anchor="middle" xml:space="preserve">instructions</text>
+<path d="M1080,200 L1300,200" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)" marker-start="url(#sd)"/>
+<text x="1190" y="178" font-size="26" fill="#666666" text-anchor="middle" xml:space="preserve">calls and results</text>
+<text x="320" y="366" font-size="30" fill="#111111" text-anchor="middle" xml:space="preserve">A skill describes how</text>
+<text x="320" y="407" font-size="30" fill="#111111" text-anchor="middle" xml:space="preserve">the work is done.</text>
+<text x="1520" y="366" font-size="30" fill="#111111" text-anchor="middle" xml:space="preserve">An MCP server gives access</text>
+<text x="1520" y="407" font-size="30" fill="#111111" text-anchor="middle" xml:space="preserve">to systems outside Claude.</text>
+<text x="920" y="366" font-size="30" fill="#666666" text-anchor="middle" xml:space="preserve">Claude uses both</text>
+<text x="920" y="407" font-size="30" fill="#666666" text-anchor="middle" xml:space="preserve">in the same task.</text></svg>

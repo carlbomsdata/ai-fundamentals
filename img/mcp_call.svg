@@ -1,50 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="995" viewBox="0 0 1840 995" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="995" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<path d="M170,130 L170,975" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<rect x="20" y="30" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="170" y="91" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">The user</text>
-<path d="M540,130 L540,975" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<rect x="390" y="30" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="540" y="72" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude</text>
-<text x="540" y="114" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">the model</text>
-<path d="M920,130 L920,975" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<rect x="770" y="30" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="920" y="72" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">The host</text>
-<text x="920" y="114" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">with MCP client</text>
-<path d="M1300,130 L1300,975" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<rect x="1150" y="30" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1300" y="91" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<path d="M1670,130 L1670,975" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<rect x="1520" y="30" width="300" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1670" y="72" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">The system</text>
-<text x="1670" y="114" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">e.g. the database</text>
-<path d="M170,215 L540,215" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="261.84" y="171" width="186.32000000000002" height="40" fill="#FFFFFF"/>
-<text x="355" y="199" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">1. Question</text>
-<path d="M540,295 L920,295" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="583.92" y="251" width="292.16" height="40" fill="#FFFFFF"/>
-<text x="730" y="279" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">2. Requests a tool</text>
-<path d="M920,375 L170,375" stroke="#E8710A" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>
-<rect x="383.79999999999995" y="331" width="322.40000000000003" height="40" fill="#FFFFFF"/>
-<text x="545" y="359" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">3. Asks for approval</text>
-<path d="M170,455 L920,455" stroke="#E8710A" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>
-<rect x="451.84" y="411" width="186.32000000000002" height="40" fill="#FFFFFF"/>
-<text x="545" y="439" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">4. Approves</text>
-<path d="M920,535 L1300,535" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="995.22" y="493" width="229.56" height="38" fill="#FFFFFF"/>
-<text x="1110" y="519" font-size="26" fill="#1E1E1E" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">5. tools/call</text>
-<path d="M1300,615 L1670,615" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="1308.68" y="571" width="352.64000000000004" height="40" fill="#FFFFFF"/>
-<text x="1485" y="599" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">6. Query to the system</text>
-<path d="M1670,695 L1300,695" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="1414.52" y="651" width="140.96" height="40" fill="#FFFFFF"/>
-<text x="1485" y="679" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">7. Reply</text>
-<path d="M1300,775 L920,775" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="1031.96" y="731" width="156.08" height="40" fill="#FFFFFF"/>
-<text x="1110" y="759" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">8. Result</text>
-<path d="M920,855 L540,855" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="576.36" y="811" width="307.28000000000003" height="40" fill="#FFFFFF"/>
-<text x="730" y="839" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">9. Result to Claude</text>
-<path d="M540,935 L170,935" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="269.4" y="891" width="171.20000000000002" height="40" fill="#FFFFFF"/>
-<text x="355" y="919" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">10. Answer</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="995" viewBox="0 0 1840 995" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="995" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<path d="M170,130 L170,975" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<rect x="20" y="30" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="170" y="91" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">The user</text>
+<path d="M540,130 L540,975" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<rect x="390" y="30" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="540" y="72" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude</text>
+<text x="540" y="114" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">the model</text>
+<path d="M920,130 L920,975" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<rect x="770" y="30" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="920" y="72" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">The host</text>
+<text x="920" y="114" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">with MCP client</text>
+<path d="M1300,130 L1300,975" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<rect x="1150" y="30" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1300" y="91" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<path d="M1670,130 L1670,975" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<rect x="1520" y="30" width="300" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1670" y="72" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">The system</text>
+<text x="1670" y="114" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">e.g. the database</text>
+<path d="M170,215 L540,215" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="261.84" y="171" width="186.32000000000002" height="40" fill="#ffffff"/>
+<text x="355" y="199" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">1. Question</text>
+<path d="M540,295 L920,295" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="583.92" y="251" width="292.16" height="40" fill="#ffffff"/>
+<text x="730" y="279" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">2. Requests a tool</text>
+<path d="M920,375 L170,375" stroke="#2563eb" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>
+<rect x="383.79999999999995" y="331" width="322.40000000000003" height="40" fill="#ffffff"/>
+<text x="545" y="359" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">3. Asks for approval</text>
+<path d="M170,455 L920,455" stroke="#2563eb" stroke-width="4" fill="none" stroke-dasharray="14 9" marker-end="url(#eo)"/>
+<rect x="451.84" y="411" width="186.32000000000002" height="40" fill="#ffffff"/>
+<text x="545" y="439" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">4. Approves</text>
+<path d="M920,535 L1300,535" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="995.22" y="493" width="229.56" height="38" fill="#ffffff"/>
+<text x="1110" y="519" font-size="26" fill="#111111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">5. tools/call</text>
+<path d="M1300,615 L1670,615" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="1308.68" y="571" width="352.64000000000004" height="40" fill="#ffffff"/>
+<text x="1485" y="599" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">6. Query to the system</text>
+<path d="M1670,695 L1300,695" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="1414.52" y="651" width="140.96" height="40" fill="#ffffff"/>
+<text x="1485" y="679" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">7. Reply</text>
+<path d="M1300,775 L920,775" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="1031.96" y="731" width="156.08" height="40" fill="#ffffff"/>
+<text x="1110" y="759" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">8. Result</text>
+<path d="M920,855 L540,855" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="576.36" y="811" width="307.28000000000003" height="40" fill="#ffffff"/>
+<text x="730" y="839" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">9. Result to Claude</text>
+<path d="M540,935 L170,935" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="269.4" y="891" width="171.20000000000002" height="40" fill="#ffffff"/>
+<text x="355" y="919" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">10. Answer</text></svg>

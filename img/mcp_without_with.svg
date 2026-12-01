@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="640" viewBox="0 0 1840 640" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="640" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<text x="460" y="75" font-size="40" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Without MCP</text>
-<text x="1380" y="75" font-size="40" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">With MCP</text>
-<path d="M920,30 L920,620" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<path d="M330,180 L590,180" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,180 L590,330" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,180 L590,480" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,330 L590,180" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,330 L590,330" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,330 L590,480" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,480 L590,180" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,480 L590,330" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<path d="M330,480 L590,480" stroke="#4A4A4A" stroke-width="3" fill="none"/>
-<rect x="50" y="130" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="190" y="191" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude Code</text>
-<rect x="590" y="130" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="730" y="191" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Database</text>
-<rect x="970" y="130" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1110" y="191" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude Code</text>
-<rect x="1550" y="130" width="250" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="1675" y="191" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Database</text>
-<path d="M1250,180 L1330,180" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<path d="M1470,180 L1550,180" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<rect x="50" y="280" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="190" y="341" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude app</text>
-<rect x="590" y="280" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="730" y="341" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">GitHub</text>
-<rect x="970" y="280" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1110" y="341" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Claude app</text>
-<rect x="1550" y="280" width="250" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="1675" y="341" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">GitHub</text>
-<path d="M1250,330 L1330,330" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<path d="M1470,330 L1550,330" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<rect x="50" y="430" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="190" y="491" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Other AI app</text>
-<rect x="590" y="430" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="730" y="491" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Files</text>
-<rect x="970" y="430" width="280" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1110" y="491" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Other AI app</text>
-<rect x="1550" y="430" width="250" height="100" rx="8" fill="#FFFFFF" stroke="#4A4A4A" stroke-width="3"/>
-<text x="1675" y="491" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">Files</text>
-<path d="M1250,480 L1330,480" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<path d="M1470,480 L1550,480" stroke="#1E1E1E" stroke-width="4" fill="none"/>
-<rect x="1330" y="130" width="140" height="400" rx="8" fill="#E8710A" stroke="#E8710A" stroke-width="4"/>
-<text x="1400" y="344" font-size="40" font-weight="bold" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">MCP</text>
-<text x="460" y="600" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Every app needs its own integration with every system.</text>
-<text x="1380" y="600" font-size="28" fill="#4A4A4A" text-anchor="middle" xml:space="preserve">Every app and every system connects once.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="640" viewBox="0 0 1840 640" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="640" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<text x="460" y="75" font-size="40" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Without MCP</text>
+<text x="1380" y="75" font-size="40" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">With MCP</text>
+<path d="M920,30 L920,620" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<path d="M330,180 L590,180" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,180 L590,330" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,180 L590,480" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,330 L590,180" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,330 L590,330" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,330 L590,480" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,480 L590,180" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,480 L590,330" stroke="#666666" stroke-width="3" fill="none"/>
+<path d="M330,480 L590,480" stroke="#666666" stroke-width="3" fill="none"/>
+<rect x="50" y="130" width="280" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="190" y="191" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude Code</text>
+<rect x="590" y="130" width="280" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="730" y="191" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Database</text>
+<rect x="970" y="130" width="280" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1110" y="191" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude Code</text>
+<rect x="1550" y="130" width="250" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="1675" y="191" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Database</text>
+<path d="M1250,180 L1330,180" stroke="#111111" stroke-width="4" fill="none"/>
+<path d="M1470,180 L1550,180" stroke="#111111" stroke-width="4" fill="none"/>
+<rect x="50" y="280" width="280" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="190" y="341" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude app</text>
+<rect x="590" y="280" width="280" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="730" y="341" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">GitHub</text>
+<rect x="970" y="280" width="280" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1110" y="341" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Claude app</text>
+<rect x="1550" y="280" width="250" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="1675" y="341" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">GitHub</text>
+<path d="M1250,330 L1330,330" stroke="#111111" stroke-width="4" fill="none"/>
+<path d="M1470,330 L1550,330" stroke="#111111" stroke-width="4" fill="none"/>
+<rect x="50" y="430" width="280" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="190" y="491" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Other AI app</text>
+<rect x="590" y="430" width="280" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="730" y="491" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Files</text>
+<rect x="970" y="430" width="280" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1110" y="491" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Other AI app</text>
+<rect x="1550" y="430" width="250" height="100" rx="8" fill="#ffffff" stroke="#666666" stroke-width="3"/>
+<text x="1675" y="491" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">Files</text>
+<path d="M1250,480 L1330,480" stroke="#111111" stroke-width="4" fill="none"/>
+<path d="M1470,480 L1550,480" stroke="#111111" stroke-width="4" fill="none"/>
+<rect x="1330" y="130" width="140" height="400" rx="8" fill="#111111" stroke="#111111" stroke-width="4"/>
+<text x="1400" y="344" font-size="40" font-weight="bold" fill="#ffffff" text-anchor="middle" xml:space="preserve">MCP</text>
+<text x="460" y="600" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Every app needs its own integration with every system.</text>
+<text x="1380" y="600" font-size="28" fill="#666666" text-anchor="middle" xml:space="preserve">Every app and every system connects once.</text></svg>

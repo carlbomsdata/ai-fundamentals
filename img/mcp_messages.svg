@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="655" viewBox="0 0 1840 655" font-family="Arial, Helvetica, sans-serif">
-<rect width="1840" height="655" fill="#FFFFFF"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#1E1E1E"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#1E1E1E"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#E8710A"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#E8710A"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#4A4A4A"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#4A4A4A"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#FFFFFF"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#FFFFFF"/></marker></defs>
-<path d="M640,130 L640,635" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<rect x="470" y="30" width="340" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="640" y="91" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP client</text>
-<path d="M1440,130 L1440,635" stroke="#4A4A4A" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
-<rect x="1270" y="30" width="340" height="100" rx="8" fill="#FFFFFF" stroke="#E8710A" stroke-width="4"/>
-<text x="1440" y="91" font-size="32" font-weight="bold" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">MCP server</text>
-<path d="M640,205 L1440,205" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="909.1" y="163" width="261.8" height="38" fill="#FFFFFF"/>
-<text x="1040" y="189" font-size="26" fill="#1E1E1E" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">server/discover</text>
-<path d="M1440,275 L640,275" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="841" y="231" width="398" height="40" fill="#FFFFFF"/>
-<text x="1040" y="259" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">versions and capabilities</text>
-<path d="M640,345 L1440,345" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="949.4" y="303" width="181.2" height="38" fill="#FFFFFF"/>
-<text x="1040" y="329" font-size="26" fill="#1E1E1E" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">tools/list</text>
-<path d="M1440,415 L640,415" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="772.96" y="371" width="534.08" height="40" fill="#FFFFFF"/>
-<text x="1040" y="399" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">the tools, each with a description</text>
-<path d="M640,525 L1440,525" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="949.4" y="483" width="181.2" height="38" fill="#FFFFFF"/>
-<text x="1040" y="509" font-size="26" fill="#1E1E1E" text-anchor="middle" font-family="Menlo, Consolas, Courier New, monospace" xml:space="preserve">tools/call</text>
-<path d="M1440,595 L640,595" stroke="#1E1E1E" stroke-width="4" fill="none" marker-end="url(#ed)"/>
-<rect x="954.4" y="551" width="171.20000000000002" height="40" fill="#FFFFFF"/>
-<text x="1040" y="579" font-size="28" fill="#1E1E1E" text-anchor="middle" xml:space="preserve">the result</text>
-<path d="M360,165 L360,429" stroke="#E8710A" stroke-width="6" fill="none"/>
-<text x="330" y="308" font-size="34" font-weight="bold" fill="#1E1E1E" text-anchor="end" xml:space="preserve">Discovery</text>
-<path d="M360,485 L360,609" stroke="#E8710A" stroke-width="6" fill="none"/>
-<text x="330" y="558" font-size="34" font-weight="bold" fill="#1E1E1E" text-anchor="end" xml:space="preserve">Use</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="655" viewBox="0 0 1840 655" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+<style>@media (prefers-color-scheme: dark){[fill="#111111"]{fill:#f2f2f2}[stroke="#111111"]{stroke:#f2f2f2}[fill="#ffffff"]{fill:#0d0d0d}[stroke="#ffffff"]{stroke:#0d0d0d}[fill="#666666"]{fill:#9a9a9a}[stroke="#666666"]{stroke:#9a9a9a}[fill="#e2e2e2"]{fill:#2a2a2a}[stroke="#e2e2e2"]{stroke:#2a2a2a}[fill="#f4f4f5"]{fill:#161616}[stroke="#f4f4f5"]{stroke:#161616}[fill="#ebebed"]{fill:#1f1f1f}[stroke="#ebebed"]{stroke:#1f1f1f}[fill="#2563eb"]{fill:#6ea8fe}[stroke="#2563eb"]{stroke:#6ea8fe}}</style><rect width="1840" height="655" fill="#ffffff"/><defs><marker id="ed" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#111111"/></marker><marker id="sd" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#111111"/></marker><marker id="eo" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#2563eb"/></marker><marker id="so" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#2563eb"/></marker><marker id="eg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#666666"/></marker><marker id="sg" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#666666"/></marker><marker id="ew" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="22" refY="10" orient="auto"><path d="M0,0 L24,10 L0,20 z" fill="#ffffff"/></marker><marker id="sw" markerUnits="userSpaceOnUse" markerWidth="24" markerHeight="20" refX="2" refY="10" orient="auto"><path d="M24,0 L0,10 L24,20 z" fill="#ffffff"/></marker></defs>
+<path d="M640,130 L640,635" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<rect x="470" y="30" width="340" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="640" y="91" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP client</text>
+<path d="M1440,130 L1440,635" stroke="#666666" stroke-width="2" fill="none" stroke-dasharray="14 9"/>
+<rect x="1270" y="30" width="340" height="100" rx="8" fill="#ffffff" stroke="#111111" stroke-width="4"/>
+<text x="1440" y="91" font-size="32" font-weight="bold" fill="#111111" text-anchor="middle" xml:space="preserve">MCP server</text>
+<path d="M640,205 L1440,205" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="909.1" y="163" width="261.8" height="38" fill="#ffffff"/>
+<text x="1040" y="189" font-size="26" fill="#111111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">server/discover</text>
+<path d="M1440,275 L640,275" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="841" y="231" width="398" height="40" fill="#ffffff"/>
+<text x="1040" y="259" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">versions and capabilities</text>
+<path d="M640,345 L1440,345" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="949.4" y="303" width="181.2" height="38" fill="#ffffff"/>
+<text x="1040" y="329" font-size="26" fill="#111111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">tools/list</text>
+<path d="M1440,415 L640,415" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="772.96" y="371" width="534.08" height="40" fill="#ffffff"/>
+<text x="1040" y="399" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">the tools, each with a description</text>
+<path d="M640,525 L1440,525" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="949.4" y="483" width="181.2" height="38" fill="#ffffff"/>
+<text x="1040" y="509" font-size="26" fill="#111111" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, monospace" xml:space="preserve">tools/call</text>
+<path d="M1440,595 L640,595" stroke="#111111" stroke-width="4" fill="none" marker-end="url(#ed)"/>
+<rect x="954.4" y="551" width="171.20000000000002" height="40" fill="#ffffff"/>
+<text x="1040" y="579" font-size="28" fill="#111111" text-anchor="middle" xml:space="preserve">the result</text>
+<path d="M360,165 L360,429" stroke="#2563eb" stroke-width="6" fill="none"/>
+<text x="330" y="308" font-size="34" font-weight="bold" fill="#111111" text-anchor="end" xml:space="preserve">Discovery</text>
+<path d="M360,485 L360,609" stroke="#2563eb" stroke-width="6" fill="none"/>
+<text x="330" y="558" font-size="34" font-weight="bold" fill="#111111" text-anchor="end" xml:space="preserve">Use</text></svg>
